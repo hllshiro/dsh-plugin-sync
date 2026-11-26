@@ -74,8 +74,8 @@
       },
       "versions": [
         {
-          "version": "1.9.92",
-          "publishTimestamp": 1795598235,
+          "version": "1.9.93",
+          "publishTimestamp": 1795672133,
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.3.0-0"
           },
@@ -233,8 +233,8 @@
       },
       "versions": [
         {
-          "version": "0.87.1",
-          "publishTimestamp": 1795371681,
+          "version": "0.87.2",
+          "publishTimestamp": 1795662854,
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
           },
@@ -324,6 +324,77 @@
         {
           "version": "0.1.3",
           "publishTimestamp": 1795683871,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-claude-style",
+      "title": {
+        "en": "dsh-claude-style"
+      },
+      "description": {
+        "en": "Claude Code Desktop theme for DeepSeek Harness (dsh) web GUI — visual & interaction overhaul"
+      },
+      "author": "Nwflower",
+      "homepage": "https://github.com/Nwflower/dsh-claude-style#readme",
+      "repository": {
+        "url": "git+https://github.com/Nwflower/dsh-claude-style.git"
+      },
+      "versions": [
+        {
+          "version": "0.22.3",
+          "publishTimestamp": 1795630081,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mcp-connector",
+      "title": {
+        "en": "dsh-mcp-connector"
+      },
+      "description": {
+        "en": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio."
+      },
+      "homepage": "https://github.com/duhu2000/dsh-mcp-connector#readme",
+      "repository": {
+        "url": "git+https://github.com/duhu2000/dsh-mcp-connector.git"
+      },
+      "versions": [
+        {
+          "version": "0.2.121",
+          "publishTimestamp": 1795601024,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-boot-suite",
+      "title": {
+        "en": "dsh-boot-suite"
+      },
+      "description": {
+        "en": "两幕启动动画（默认档案暖白 + 鲸鱼娘扫描睁眼，2K/4K 可切），支持导入视频/图片、三段转场、11→6 套配音音色与 5 种声音效果、聊天背景/循环视频、内置 iframe 启动模板（全景大肥鱼-含彩蛋版）与更新前自动回滚。"
+      },
+      "author": "沈宏宏 · LeeRolling",
+      "homepage": "https://github.com/LeeRolling/dsh-boot-suite#readme",
+      "repository": {
+        "url": "git+https://github.com/LeeRolling/dsh-boot-suite.git"
+      },
+      "versions": [
+        {
+          "version": "2.16.16",
+          "publishTimestamp": 1795540586,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
