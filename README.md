@@ -15,7 +15,6 @@
 | `mirror.config.json` | 环境配置（源/目标 registry、DSH 版本、策略），手工维护 |
 | `plugins.json` | 插件清单（当前版本 + `seen` 审计），由命令维护 |
 | `index.json` | **交付物**，`build` 生成并自检，不要手改 |
-| `cache/cache.json` | 暖缓存台账：每个 `包@版本` 的 integrity / size / warmedAt |
 | `dsh-mirror.mjs` | 工具本体（Node ≥ 22，无第三方依赖） |
 | `tools/` | 辅助脚本：闭包核对、ASAR 读取、索引格式参考 |
 
@@ -33,7 +32,7 @@ node dsh-mirror.mjs update                         # 推进指针（--check 只�
 node dsh-mirror.mjs build                          # 生成 index.json 并自检
 ```
 
-`install` 会对 `dependencies` + `optionalDependencies` 逐个暖一遍（GET 触发源 Verdaccio 落盘，字节不保存；`--no-deps` 只暖插件本体）。暖缓存不按台账短路——每次都真的发请求，由源站自己判断“有就本地返回、没有就回源补”。
+`install` 会对 `dependencies` + `optionalDependencies` 逐个暖一遍（GET 触发源 Verdaccio 落盘，字节算完校验收据即丢弃；`--no-deps` 只暖插件本体）。暖缓存不按任何本地状态短路——每次都真的发请求，由源站自己判断“有就本地返回、没有就回源补”。
 
 ## 版本指针规则
 
@@ -57,7 +56,7 @@ node dsh-mirror.mjs build                          # 生成 index.json 并自检
   "allowDowngrade": false,
   "indexTitle": { "en": "Intranet plugins", "zh": "内网插件" },
   "indexDescription": { "en": "Synced from upstream registry", "zh": "从上游注册表同步" },
-  "paths": { "manifest": "plugins.json", "cache": "cache", "out": "." }
+  "paths": { "manifest": "plugins.json", "out": "." }
 }
 ```
 
@@ -90,7 +89,7 @@ git add -A && git commit -m "sync plugins" && git push
 
 | 脚本 | 用途 |
 |---|---|
-| `check-closure.mjs` | 对着某个 registry 核对闭包：元数据可达、版本存在、tarball 可 HEAD。默认清单取 `cache/cache.json` |
+| `check-closure.mjs` | 对着某个 registry 核对：元数据可达、版本存在、tarball 可 HEAD。默认清单取 `plugins.json` 的顶层插件版本；要查完整依赖闭包就传一个 `pkg@version` 清单文件 |
 | `scan-asar.js` / `asar-lite.js` | 读取 DSH 的 `app.asar`，查插件市场实现细节 |
 | `find-pm-row.js` | 在 ASAR 里定位插件市场相关代码行 |
 | `plugin-market.zh.md` | DSH 插件市场索引格式的中文笔记 |
@@ -100,4 +99,5 @@ git add -A && git commit -m "sync plugins" && git push
 - 只支持 npm 源；`source.type: "git"` 未实现（GitHub 仓库包若已发布到 registry 可直接用）。
 - 插件标题默认用包名，未从包内读取本地化标题；图标不生成。
 - 不校验内网是否真的同步到了包——可在内网执行 `npm view <pkg> version --registry <内网>` 抽查。
+- 没有本地台账：依赖闭包是否暖过无法离线核对，只能在线跑 `check-closure`（或直接重跑 `install`）。
 - 不保留 tarball 副本：源站 storage 是唯一事实来源；上游删版后本地无法还原，只能回源重拉。

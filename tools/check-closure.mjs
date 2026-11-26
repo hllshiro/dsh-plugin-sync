@@ -3,20 +3,20 @@
 //  - version present in metadata?
 //  - tarball actually fetchable (HEAD)?
 // usage: node check-closure.mjs <registry-url> [closure.txt]
-// 不给第三个参数时，清单取自 ../cache/cache.json（暖缓存台账），
-// 不再需要单独维护一份 closure 快照文件。
+// 不给第三个参数时，清单取自 ../plugins.json 的插件版本（只含顶层插件，
+// 不含依赖闭包；要核对完整闭包就传一个 pkg@version 清单文件）。
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CACHE = path.join(ROOT, 'cache', 'cache.json');
+const MANIFEST = path.join(ROOT, 'plugins.json');
 const registry = (process.argv[2] || '').replace(/\/+$/, '');
 if (!registry) { console.error('usage: node check-closure.mjs <registry-url> [closure.txt]'); process.exit(2); }
 
 const specs = process.argv[3]
   ? readFileSync(process.argv[3], 'utf8').split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#'))
-  : Object.keys(JSON.parse(readFileSync(CACHE, 'utf8')).entries).sort();
+  : JSON.parse(readFileSync(MANIFEST, 'utf8')).plugins.map((p) => `${p.name}@${p.version}`).sort();
 const byName = new Map();
 for (const spec of specs) {
   const at = spec.lastIndexOf('@');

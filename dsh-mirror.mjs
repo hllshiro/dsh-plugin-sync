@@ -22,7 +22,7 @@
  *   node dsh-mirror.mjs update --check
  *   node dsh-mirror.mjs build
  */
-import { readFile, writeFile, mkdir, readdir, stat, rm } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import process from 'node:process';
@@ -215,30 +215,18 @@ class Mirror {
   constructor(dir, config) {
     this.dir = dir;
     this.config = config;
-    this.cacheDir = path.join(dir, config.paths.cache);
-    this.cacheFile = path.join(this.cacheDir, 'cache.json');
     this.manifestFile = path.join(dir, config.paths.manifest);
     this.outDir = path.join(dir, config.paths.out);
-    this.cache = { schema: SCHEMA, entries: {} };
     this.manifest = { schema: SCHEMA, plugins: [] };
     this.packuments = new Map();
-    this.downloaded = 0;
-    this.downloadedBytes = 0;
   }
 
   get source() { return trimSlash(this.config.sourceRegistry); }
   get target() { return (this.config.targetRegistry || '').trim(); }
 
   async load() {
-    this.cache = await readJson(this.cacheFile, { schema: SCHEMA, entries: {} });
-    if (!this.cache.entries) this.cache.entries = {};
     this.manifest = await readJson(this.manifestFile, { schema: SCHEMA, plugins: [] });
     if (!Array.isArray(this.manifest.plugins)) this.manifest.plugins = [];
-    // 旧台账里记的是本地文件名；现在只暖缓存、不落盘，迁移成纯校验台账
-    for (const e of Object.values(this.cache.entries)) {
-      delete e.file;
-      if (e.fetchedAt !== undefined) { e.warmedAt ??= e.fetchedAt; delete e.fetchedAt; }
-    }
     for (const p of this.manifest.plugins) {
       if (p.cached !== undefined) { p.warmed = p.cached; delete p.cached; }
     }
@@ -246,9 +234,7 @@ class Mirror {
   }
 
   async save() {
-    this.cache.updatedAt = nowIso();
     this.manifest.updatedAt = nowIso();
-    await writeJson(this.cacheFile, this.cache);
     await writeJson(this.manifestFile, this.manifest);
   }
 
@@ -275,9 +261,8 @@ class Mirror {
 
   /**
    * 暖缓存：GET 一次 tarball，让源 registry 把它落进自己的 storage；字节算完校验值即丢弃，
-   * 不在本地保留。台账只记 integrity / size / warmedAt。
-   * 不按台账短路：源 registry 自己会判断有没有（有就本地返回、没有就回源补），
-   * 每次都真的发一次请求，这个判断才生效。
+   * 既不在本地保留、也不记台账。不按任何本地状态短路：源 registry 自己会判断有没有
+   * （有就本地返回、没有就回源补），每次都真的发一次请求，这个判断才生效。
    */
   async warmTarball(name, version, packumentEntry) {
     const key = `${name}@${version}`;
@@ -293,9 +278,6 @@ class Mirror {
     if (expected && expected.startsWith('sha512-') && expected !== integrity) {
       throw new Error(`integrity mismatch for ${key}\n  expected ${expected}\n  got      ${integrity}`);
     }
-    this.cache.entries[key] = { integrity, size: buf.length, warmedAt: nowIso() };
-    this.downloaded++;
-    this.downloadedBytes += buf.length;
     return { size: buf.length, integrity };
   }
 
@@ -485,16 +467,15 @@ class Mirror {
     return before !== this.manifest.plugins.length;
   }
 
-  async build({ validateOnly = false, strict = false } = {}) {
+  async build({ validateOnly = false } = {}) {
     if (!validateOnly) {
       if (!this.target) throw new Error('config.targetRegistry is empty; set it to your intranet registry URL');
-      const missingCache = [];
       const plugins = [];
       for (const p of this.manifest.plugins) {
         if (!p.version) throw new Error(`plugin ${p.name} has no version`);
         const versions = this.config.history === 'all'
-          ? [...new Set([...(p.seen || []), p.version])].map((v) => this.versionEntry(p, v, missingCache)).sort((a, b) => compareSemver(b.version, a.version))
-          : [this.versionEntry(p, p.version, missingCache)];
+          ? [...new Set([...(p.seen || []), p.version])].map((v) => this.versionEntry(p, v)).sort((a, b) => compareSemver(b.version, a.version))
+          : [this.versionEntry(p, p.version)];
         plugins.push({
           name: p.name,
           title: p.title || { en: p.name },
@@ -514,10 +495,7 @@ class Mirror {
       const outFile = path.join(this.outDir, 'index.json');
       await writeJson(outFile, index);
       const problems = validateIndex(index);
-      if (strict && missingCache.length) {
-        for (const key of missingCache) problems.push(`tarball never warmed: ${key}`);
-      }
-      return { outFile, index, problems, missingCache };
+      return { outFile, index, problems };
     }
     // validate-only：校验已生成文件
     const outFile = path.join(this.outDir, 'index.json');
@@ -525,9 +503,7 @@ class Mirror {
     return { outFile, index, problems: validateIndex(index) };
   }
 
-  versionEntry(p, version, missingCache = []) {
-    const seen = this.cache.entries[`${p.name}@${version}`];
-    if (!seen) missingCache.push(`${p.name}@${version}`);
+  versionEntry(p, version) {
     return {
       version,
       publishTimestamp: p.publishTimestamp,
@@ -608,7 +584,7 @@ async function loadMirror(dir) {
 const HELP = `dsh-mirror — DSH 插件镜像工作台
 
   init      --source <verdaccio> --target <intranet registry> --dsh <version>
-  install   <pkg[@version]> [--no-deps] [--prerelease] [--force]
+  install   <pkg[@version]> [--no-deps] [--prerelease]
   remove    <pkg>
   update    [pkg...] [--check] [--no-deps]
   list      [--check]
@@ -635,7 +611,7 @@ async function main() {
       allowDowngrade: false,
       indexTitle: { en: 'Intranet plugins', zh: '内网插件' },
       indexDescription: { en: 'Synced from upstream registry', zh: '从上游注册表同步' },
-      paths: { manifest: 'plugins.json', cache: 'cache', out: '.' },
+      paths: { manifest: 'plugins.json', out: '.' },
     };
     await writeJson(configFile, config);
     await writeJson(path.join(dir, config.paths.manifest), { schema: SCHEMA, plugins: [] });
@@ -693,20 +669,14 @@ async function main() {
           extra = latestTag === p.version ? ' (latest)' : ` (latest tag: ${latestTag})`;
         } catch (e) { extra = ` (check failed: ${e.message})`; }
       }
-      const warm = m.cache.entries[`${p.name}@${p.version}`];
-      console.log(`  ${p.name.padEnd(34)} ${p.version.padEnd(12)} ${warm ? fmtBytes(warm.size) : 'not warmed'}${extra}`);
+      console.log(`  ${p.name.padEnd(34)} ${p.version}${extra}`);
     }
     return;
   }
 
   if (command === 'build') {
-    const { outFile, index, problems, missingCache } = await m.build({ validateOnly: !!args.validateOnly, strict: !!args.strict });
+    const { outFile, index, problems } = await m.build({ validateOnly: !!args.validateOnly });
     console.log(`✔ wrote ${path.relative(dir, outFile)} — ${index.plugins.length} plugins, ${index.plugins.reduce((n, p) => n + p.versions.length, 0)} versions`);
-    if (missingCache?.length) {
-      console.warn(`  ! ${missingCache.length} tarball(s) never warmed on the source registry — run install/update first`);
-      for (const key of missingCache.slice(0, 5)) console.warn(`    - ${key}`);
-      if (missingCache.length > 5) console.warn('    …');
-    }
     if (problems.length) {
       for (const p of problems) console.error(`  ✖ ${p}`);
       process.exitCode = 1;

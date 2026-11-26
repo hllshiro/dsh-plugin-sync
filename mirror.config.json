@@ -15,7 +15,6 @@
   },
   "paths": {
     "manifest": "plugins.json",
-    "cache": "cache",
     "out": "."
   }
 }
