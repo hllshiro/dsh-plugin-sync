@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+# 一次性证据目录（如从旧工作区带过来）
+install-test*/
+resolve-test*/
+pack*/
+npm-cache/

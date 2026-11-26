@@ -1,0 +1,21 @@
+{
+  "sourceRegistry": "http://192.168.2.8:4873/",
+  "targetRegistry": "http://npmjs.senjone.com/",
+  "dshVersion": "0.2.2-rc.5",
+  "history": 1,
+  "allowPrerelease": false,
+  "allowDowngrade": false,
+  "indexTitle": {
+    "en": "Intranet plugins",
+    "zh": "内网插件"
+  },
+  "indexDescription": {
+    "en": "Synced from upstream registry",
+    "zh": "从上游注册表同步"
+  },
+  "paths": {
+    "manifest": "plugins.json",
+    "cache": "cache",
+    "out": "."
+  }
+}

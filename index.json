@@ -1,0 +1,319 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Intranet plugins",
+    "zh": "内网插件"
+  },
+  "description": {
+    "en": "Synced from upstream registry",
+    "zh": "从上游注册表同步"
+  },
+  "plugins": [
+    {
+      "name": "dsh-n8n-plugin",
+      "title": {
+        "en": "dsh-n8n-plugin"
+      },
+      "description": {
+        "en": "DeepSeek Harness Web GUI 的 n8n 工作流运维插件：设置页可管理多个 n8n 实例（每个实例一个别名 + 实例地址 + API Key，存储于 ~/.dsh/dsh-n8n-plugin.json），并提供 24 个 Agent 工具（n8n_instances、n8n_workflows、n8n_workflow_get/create/update/delete/publish/validate/clone/tags、n8n_executions、n8n_execution_g"
+      },
+      "author": "lchqi1998",
+      "homepage": "https://github.com/lchqi1998/dsh-n8n-plugin#readme",
+      "repository": {
+        "url": "git+https://github.com/lchqi1998/dsh-n8n-plugin.git"
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1794464680,
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "billion-context",
+      "title": {
+        "en": "billion-context"
+      },
+      "description": {
+        "en": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all"
+      },
+      "author": "ranxianglei",
+      "homepage": "https://github.com/ranxianglei/billion-context#readme",
+      "repository": {
+        "url": "git+https://github.com/ranxianglei/billion-context.git"
+      },
+      "versions": [
+        {
+          "version": "0.1.216",
+          "publishTimestamp": 1794905865,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-cost-meter",
+      "title": {
+        "en": "dsh-cost-meter"
+      },
+      "description": {
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(16 家,含 WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询"
+      },
+      "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
+      "repository": {
+        "url": "git+https://github.com/Han-1413141/dsh-cost-meter.git"
+      },
+      "versions": [
+        {
+          "version": "1.9.92",
+          "publishTimestamp": 1795598235,
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-free-search",
+      "title": {
+        "en": "dsh-free-search"
+      },
+      "description": {
+        "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
+      },
+      "homepage": "https://github.com/DDDMUC/dsh-free-search#readme",
+      "repository": {
+        "url": "git+https://github.com/DDDMUC/dsh-free-search.git"
+      },
+      "versions": [
+        {
+          "version": "0.9.88",
+          "publishTimestamp": 1795598323,
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-skills-manager",
+      "title": {
+        "en": "@michengai/dsh-skills-manager"
+      },
+      "description": {
+        "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH"
+      },
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-skills-manager#readme",
+      "repository": {
+        "url": "git+https://github.com/MichengAI/dsh-skills-manager.git"
+      },
+      "versions": [
+        {
+          "version": "1.5.5",
+          "publishTimestamp": 1795520189,
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-archive-manager",
+      "title": {
+        "en": "@michengai/dsh-archive-manager"
+      },
+      "description": {
+        "en": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs."
+      },
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-archive-manager#readme",
+      "repository": {
+        "url": "git+https://github.com/MichengAI/dsh-archive-manager.git"
+      },
+      "versions": [
+        {
+          "version": "1.5.0",
+          "publishTimestamp": 1795570475,
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mnemon",
+      "title": {
+        "en": "dsh-mnemon"
+      },
+      "description": {
+        "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box."
+      },
+      "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
+      "repository": {
+        "url": "git+https://github.com/omdsh-dev/dsh-mnemon.git"
+      },
+      "versions": [
+        {
+          "version": "0.5.55",
+          "publishTimestamp": 1795545367,
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-rewind-plugin",
+      "title": {
+        "en": "dsh-rewind-plugin"
+      },
+      "description": {
+        "en": "In-window conversation rewind with workspace file restore"
+      },
+      "homepage": "https://github.com/SiriLee/dsh-rewind#readme",
+      "repository": {
+        "url": "git+https://github.com/SiriLee/dsh-rewind.git"
+      },
+      "versions": [
+        {
+          "version": "0.24.1",
+          "publishTimestamp": 1795508883,
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-context",
+      "title": {
+        "en": "dsh-context"
+      },
+      "description": {
+        "en": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves."
+      },
+      "author": "bowenliang123",
+      "homepage": "https://github.com/bowenliang123/dsh-context",
+      "repository": {
+        "url": "git+https://github.com/bowenliang123/dsh-context.git"
+      },
+      "versions": [
+        {
+          "version": "0.87.1",
+          "publishTimestamp": 1795371681,
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dshmarket",
+      "title": {
+        "en": "dshmarket"
+      },
+      "description": {
+        "en": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。"
+      },
+      "homepage": "https://dshmarket.com",
+      "repository": {
+        "url": "git+https://github.com/dsh-market/dsh-market.git"
+      },
+      "versions": [
+        {
+          "version": "1.84.1",
+          "publishTimestamp": 1795534482,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-harness-autostart",
+      "title": {
+        "en": "dsh-harness-autostart"
+      },
+      "description": {
+        "en": "Starts DeepSeek Harness automatically with Windows, and adds a Settings > General switch plus a dsh_autostart tool to inspect, enable or disable the startup entry."
+      },
+      "author": "lolitakawayi",
+      "homepage": "https://github.com/lolitakawayi/dsh-harness-autostart#readme",
+      "repository": {
+        "url": "git+https://github.com/lolitakawayi/dsh-harness-autostart.git"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1793422419,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@ds-hu/dsh-auto-task-center",
+      "title": {
+        "en": "@ds-hu/dsh-auto-task-center"
+      },
+      "description": {
+        "en": "Task Center for the DeepSeek Harness Web GUI: create and manage Host-wide scheduled and webhook tasks from a sidebar page or the right sidebar, delivered into a new session in any workspace or into an existing session, plus a 任务管理 agent preset."
+      },
+      "homepage": "https://github.com/ds-hu/dsh-auto-task-center#readme",
+      "repository": {
+        "url": "git+https://github.com/ds-hu/dsh-auto-task-center.git"
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1794850195,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    }
+  ]
+}

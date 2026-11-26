@@ -1,0 +1,581 @@
+{
+  "schema": 1,
+  "entries": {
+    "dsh-n8n-plugin@0.4.0": {
+      "integrity": "sha512-5BZjjwkDcQ4vAmofGAwA7mcGkQ006KicXUd0xZPsVe6I9CGMQQXlGMYmIUKvC35/tVCY3GU1UXwb8+AtFqEWSw==",
+      "size": 91209,
+      "warmedAt": "2026-11-25T11:09:02.801Z"
+    },
+    "@deepseek-ai/schemastery@3.19.0": {
+      "integrity": "sha512-bDXoYQa7ghAhmdYD5VPlzKxEzJV/aKkz5l4V5h1u06z8GAPN1ROewSjvR9WiXhpa52E9fng8lpH5QdCRIQgnyQ==",
+      "size": 27569,
+      "warmedAt": "2026-11-25T11:09:03.071Z"
+    },
+    "@deepseek-ai/cosmokit@1.9.0": {
+      "integrity": "sha512-5O1S53mZiJyZYcvxxD0Qv1EY7qFPSxbGyD8CbVK6gw7W9FvcXZj2YIX1ZkOqyQQ3Xt2rFkZDHJv0+V3Zmmp8CA==",
+      "size": 17422,
+      "warmedAt": "2026-11-25T11:09:03.331Z"
+    },
+    "@standard-schema/spec@1.1.0": {
+      "integrity": "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==",
+      "size": 4178,
+      "warmedAt": "2026-11-25T11:09:03.612Z"
+    },
+    "billion-context@0.1.216": {
+      "integrity": "sha512-98Q5eSqk0LyemCJ45OrYmZvEd0qpzBjLokthZlQ4yA7yvgUlzuM7fp6iq9dPAJ4N4vaplnvZeld0JxM4S7Ti1A==",
+      "size": 11482388,
+      "warmedAt": "2026-11-25T11:09:41.468Z"
+    },
+    "zod@4.6.7": {
+      "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==",
+      "size": 1141941,
+      "warmedAt": "2026-11-25T11:09:42.060Z"
+    },
+    "mysql2@3.24.6": {
+      "integrity": "sha512-enu73KhbAua2L3dIxjc6qg6ZJ7H3pt1BImZASWNWY5xSsmJ1ZuUPULTDGXgmJbI61vb+nJAG19IZclIq19UidQ==",
+      "size": 152803,
+      "warmedAt": "2026-11-25T11:09:42.391Z"
+    },
+    "long@5.3.2": {
+      "integrity": "sha512-mNAgZ1GmyNhD7AuqnTG3/VQ26o760+ZYBPKjPvugO8+nLbYfX6TVpJPseBvopbdY+qpZ/lKUnmEc1LeZYS3QAA==",
+      "size": 26736,
+      "warmedAt": "2026-11-25T11:09:42.635Z"
+    },
+    "lru.min@1.1.5": {
+      "integrity": "sha512-5J9ysMYUpYIg9RF2vJpy9SinEmSviFSe0GyPpCQ4L5QSkLAgeLXlTAOu2ZwWUU5m+0SBl6gUU1R1ZQB3aKypfA==",
+      "size": 8650,
+      "warmedAt": "2026-11-25T11:09:42.878Z"
+    },
+    "iconv-lite@0.7.3": {
+      "integrity": "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==",
+      "size": 189859,
+      "warmedAt": "2026-11-25T11:09:43.548Z"
+    },
+    "sql-escaper@1.9.1": {
+      "integrity": "sha512-4p522TVYaJXTbMlYgAwacjyg3EJyYe9KYWYlYJVwZG1YjtzxU5m5iSzsZoGI69Po7j3i/2tKlpZQi7uvhTL+WA==",
+      "size": 20802,
+      "warmedAt": "2026-11-25T11:09:43.791Z"
+    },
+    "aws-ssl-profiles@1.1.2": {
+      "integrity": "sha512-NZKeq9AfyQvEeNlN0zSYAaWrmBffJh3IELMZfRpJVWgrpEbtEpnjvzqBPf+mxoI287JohRDoa+/nsfqqiZmF6g==",
+      "size": 89249,
+      "warmedAt": "2026-11-25T11:09:44.882Z"
+    },
+    "generate-function@2.3.1": {
+      "integrity": "sha512-eeB5GfMNeevm/GRYq20ShmsaGcmI81kIX2K9XQx5miC8KdHaC6Jm0qQ8ZNeGOi7wYB8OsdxKs+Y2oVuTFuVwKQ==",
+      "size": 3632,
+      "warmedAt": "2026-11-25T11:09:45.118Z"
+    },
+    "named-placeholders@1.1.6": {
+      "integrity": "sha512-Tz09sEL2EEuv5fFowm419c1+a/jSMiBjI9gHxVLrVdbUkkNUUfjsVYs9pVZu5oCon/kmRh9TfLEObFtkVxmY0w==",
+      "size": 3023,
+      "warmedAt": "2026-11-25T11:09:45.358Z"
+    },
+    "is-property@1.0.2": {
+      "integrity": "sha512-Ks/IoX00TtClbGQr4TWXemAnktAQvYB7HzcCxDGqEZU6oCmb2INHuOoKxbtR+HFkmYWBKv/dOZtGRiAjDhj92g==",
+      "size": 4498,
+      "warmedAt": "2026-11-25T11:09:45.835Z"
+    },
+    "dsh-cost-meter@1.9.92": {
+      "integrity": "sha512-0hMCMA1GMBRolQ1jRbkboelf0e+IoweXDVN/Leh49oKegfIZf+BEg128S5ClgcLkKSzu4ICQ8XbJs/IUg4QTyQ==",
+      "size": 6011346,
+      "warmedAt": "2026-11-25T11:09:56.584Z"
+    },
+    "zod@4.6.6": {
+      "integrity": "sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==",
+      "size": 1141937,
+      "warmedAt": "2026-11-25T11:09:56.998Z"
+    },
+    "acorn@8.15.0": {
+      "integrity": "sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==",
+      "size": 130851,
+      "warmedAt": "2026-11-25T11:09:57.302Z"
+    },
+    "dsh-free-search@0.9.88": {
+      "integrity": "sha512-SamzJc2tB2styM9yDfbDLZql8GAydp9QB4sGNXH4luFwi19M+VnqcBvODL45ppiTV0oQMaXl5Hw59vdmjkBv3g==",
+      "size": 389114,
+      "warmedAt": "2026-11-25T11:09:58.815Z"
+    },
+    "@michengai/dsh-skills-manager@1.5.5": {
+      "integrity": "sha512-rDXjqPUOQ4oJpoekNw+pQK0c3BQFwo575ZoXwNYSuF0wh+l25v8ZbKKn+nDEcgcyw5QIgJxmBhkeqckD1nZwfQ==",
+      "size": 1540061,
+      "warmedAt": "2026-11-25T11:09:59.352Z"
+    },
+    "fflate@0.8.3": {
+      "integrity": "sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==",
+      "size": 173034,
+      "warmedAt": "2026-11-25T11:09:59.614Z"
+    },
+    "@michengai/dsh-archive-manager@1.5.0": {
+      "integrity": "sha512-aGJzTJ2W6iPUat6LD4sPzvq+eU86v6YW8TeT9h2IgsnPDUDXxotZxk993OUB8rGXBfsYVkJhjp6ZA6+iHlPw8g==",
+      "size": 730396,
+      "warmedAt": "2026-11-25T11:10:02.052Z"
+    },
+    "dsh-mnemon@0.5.55": {
+      "integrity": "sha512-MX9p3ioN6I7T9Ex9g9eN/jndTWC1Q/EyCqSJ6NGC76T6aRsvfLmEV35fEx7fIDI9tz4yJyJoTmCf53GjPqhDdQ==",
+      "size": 673885,
+      "warmedAt": "2026-11-25T11:10:02.539Z"
+    },
+    "yaml@2.9.1": {
+      "integrity": "sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==",
+      "size": 112114,
+      "warmedAt": "2026-11-25T11:10:03.516Z"
+    },
+    "dsh-mnemon-provider-mem0@0.5.6": {
+      "integrity": "sha512-SLDWqo2S2sYMxqBXcA8K8AGlczj4qWiSDJUIS7OrdFBWosLgE9vOvA0Xe7X9+lmleSZlQnz9LvRPzGfIEkuOMg==",
+      "size": 8166,
+      "warmedAt": "2026-11-25T11:10:03.837Z"
+    },
+    "dsh-mnemon-source-skills@0.5.19": {
+      "integrity": "sha512-vygA5KHi/9Tz0IsBPAPX3l2oppHaspgvokWNSvu1A9AymeBDASgZlbaXRIuMhsD1N48nkcGYDQH5S5sTO7ghLg==",
+      "size": 251604,
+      "warmedAt": "2026-11-25T11:10:04.946Z"
+    },
+    "dsh-mnemon-source-runtime@0.5.26": {
+      "integrity": "sha512-C/Q3v9rHVGGzDe5lmHJtvVDLdk84VrpLUt8HfaTz/oIQbeDpXm5Th0qR7lekFjIarn5E59kvs6KK4DPXTDE+jw==",
+      "size": 47380,
+      "warmedAt": "2026-11-25T11:10:06.048Z"
+    },
+    "dsh-mnemon-provider-honcho@0.5.6": {
+      "integrity": "sha512-lp6EjTCIrlOu2Ch5SRMat2rtJOqyo12LR/bt6VixnIU9op6mf96e4LJJb9Zi1Uf4iOsswXDRufUG/yPDF2QnFg==",
+      "size": 7579,
+      "warmedAt": "2026-11-25T11:10:06.362Z"
+    },
+    "dsh-mnemon-strategy-scoped@0.5.7": {
+      "integrity": "sha512-08jct/IpgbPQmzziLo2+o1JVLwcY+zZKbkuvOE+ll0h5X+mejR4RC5lAlUzEOmZRrtgwxt8nEwrKMmtG8zV4lQ==",
+      "size": 5914,
+      "warmedAt": "2026-11-25T11:10:06.630Z"
+    },
+    "dsh-mnemon-source-documents@0.6.7": {
+      "integrity": "sha512-552br497+sJ4N3cb+KwJysWhI12aPj8rnf8CwkOjUawvmcF2nDcqtcxxpvzMNacjHoxRnWljUVzLyL9brL6XVA==",
+      "size": 53025,
+      "warmedAt": "2026-11-25T11:10:07.393Z"
+    },
+    "dsh-mnemon-strategy-general@0.5.5": {
+      "integrity": "sha512-4XZDqujbH9TlWGWhDP5ul70T3kTxxC2CXtDmUrJzMI8vze7ASiTWazGvF01hPAptMzE+BfGvArXmalzEuBD/qw==",
+      "size": 8581,
+      "warmedAt": "2026-11-25T11:10:07.709Z"
+    },
+    "dsh-mnemon-provider-retaindb@0.5.8": {
+      "integrity": "sha512-NHGIDDvYF1nkdcJSP7NT+ZZdswRZacIPb+jKXLGeBFNp/khxdgqy5b8zD2pAkEgYzzvykU25+Ca0IbqPi2y5nA==",
+      "size": 5641,
+      "warmedAt": "2026-11-25T11:10:08.033Z"
+    },
+    "dsh-mnemon-provider-byterover@0.5.9": {
+      "integrity": "sha512-FxtciN8BuwDGkIxSjP9xCVDewg2p8+eb3aJpzvvNVX66yp9E8osZGxsaNo1C2NCPkulS+OOinkenxFYE+1MB3Q==",
+      "size": 7669,
+      "warmedAt": "2026-11-25T11:10:08.765Z"
+    },
+    "dsh-mnemon-provider-hindsight@0.5.8": {
+      "integrity": "sha512-b1iLeRI/uw0IAwsWEp2vvtto9YkjHz3Rd8XpyVBbUrNWjqTQFk+pphRlCxymdtY2Kw+/9oi8ZCL9C6CwXXvT5A==",
+      "size": 14868,
+      "warmedAt": "2026-11-25T11:10:09.495Z"
+    },
+    "dsh-mnemon-provider-openviking@0.5.12": {
+      "integrity": "sha512-wZYnLVQ3IpmVDUjjZFX4/E5e9VYU7Mx/ACGyv+7fP0TRKqMKKbz8ZB6OaOuVi/icgLUYCHDF2RjMK8kFy7E1zg==",
+      "size": 17343,
+      "warmedAt": "2026-11-25T11:10:09.763Z"
+    },
+    "dsh-mnemon-provider-holographic@0.5.9": {
+      "integrity": "sha512-6FkyxQ1/lBfbsA17k9/SUBDB5A83ly4r39TicWWhkH20Hl80UqVdTy259VpP/4XXOcpRFpmwIDl0kphrF/pTQA==",
+      "size": 7714,
+      "warmedAt": "2026-11-25T11:10:10.090Z"
+    },
+    "dsh-mnemon-provider-supermemory@0.5.7": {
+      "integrity": "sha512-aNuN4A3zzFsy2dHmGI48yENNZDwKLQteauHOcL/ufwePDgufFAeP1/gWZzg8T+ZI3lXsnTZPsPk3AtEu0fobJg==",
+      "size": 5882,
+      "warmedAt": "2026-11-25T11:10:10.423Z"
+    },
+    "dsh-mnemon-source-memory-spaces@0.5.35": {
+      "integrity": "sha512-cDyYrWiq4fSPfIdIK5VYBB9wP6NNqqmK3vRZgYePc9CMGoUw2YlEli//+yRmV+H0ET6tJMJr0kMzc8RpmpE09g==",
+      "size": 313132,
+      "warmedAt": "2026-11-25T11:10:11.807Z"
+    },
+    "dsh-mnemon-strategy-auto-capture@0.5.7": {
+      "integrity": "sha512-doF1zA3evJsQPMVjiWzox0Horte3UQmAjYqTHt4OgOhgWYJLIuDQ6trE0qlvSKFuBjsukItitpYLNUbjw7Mayg==",
+      "size": 5639,
+      "warmedAt": "2026-11-25T11:10:12.058Z"
+    },
+    "dsh-mnemon-provider-mnemon-native@0.5.12": {
+      "integrity": "sha512-PRD8ITGvtzFIZipaQFo9h5htrn3jQ580QKTVukp1hD57e5ivhBPMpZHau6usExFZRiPPcB3LvWMBI1UToCaBEg==",
+      "size": 8206,
+      "warmedAt": "2026-11-25T11:10:12.339Z"
+    },
+    "dsh-mnemon-strategy-light-context@0.5.8": {
+      "integrity": "sha512-ZHE0oZg5YGhZR2jDBU8qwy1lZx/c5iP6RUEnJDghhOCOrXB23FZwOICCTSnPIhiHtMB2k9TowLSCEcZtZAfqFw==",
+      "size": 4980,
+      "warmedAt": "2026-11-25T11:10:12.592Z"
+    },
+    "dsh-mnemon-strategy-default-three-tier@0.5.17": {
+      "integrity": "sha512-RIKp9YWv4LvsTsrP/FzYYdsZOELc5CnISWDZaV+5Trk0Umxslu9/AmuGv6ZBDm5zzLgTnl+sGJGkFdg4z5TROw==",
+      "size": 17620,
+      "warmedAt": "2026-11-25T11:10:12.840Z"
+    },
+    "dsh-rewind-plugin@0.24.1": {
+      "integrity": "sha512-hUfMhRurkDmr4l57uITp3lVIZS9n9cQAxCJjp0mphOE7rvzpre1Hj4FgY0U+tePetwx70GZCLpYPGNSsSv/kLA==",
+      "size": 134046,
+      "warmedAt": "2026-11-25T11:10:13.315Z"
+    },
+    "dsh-context@0.87.1": {
+      "integrity": "sha512-8VvNjcznzfC5asutEeFL+2al5JIXho6prUHNJe9BrQR50BkXuaChqi8fupi/r4lCwi0LJs4Ne7Q3phyjExHxDw==",
+      "size": 432691,
+      "warmedAt": "2026-11-25T11:10:13.809Z"
+    },
+    "dshmarket@1.84.1": {
+      "integrity": "sha512-SujwPUojXWj6rEsUs+P28uFlktvrpOWimXd87Lb/yT5ftzeBwDV5CAfQ0nI7Tdgz2YnliXAZxIWcB/TEqHZCog==",
+      "size": 1132846,
+      "warmedAt": "2026-11-25T11:10:15.490Z"
+    },
+    "undici@7.30.2": {
+      "integrity": "sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==",
+      "size": 411346,
+      "warmedAt": "2026-11-25T11:10:15.850Z"
+    },
+    "js-yaml@4.3.2": {
+      "integrity": "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==",
+      "size": 227545,
+      "warmedAt": "2026-11-25T11:10:16.112Z"
+    },
+    "argparse@2.0.1": {
+      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==",
+      "size": 39740,
+      "warmedAt": "2026-11-25T11:10:16.350Z"
+    },
+    "dsh-harness-autostart@1.0.0": {
+      "integrity": "sha512-DutMSvdf1TmUS/onUeen1MCkkd8pYnUzA8i9075yMH5BpTQTvCje8iHCWr50uSlgjyouKf8fhOgEra02EJqp2A==",
+      "size": 22089,
+      "warmedAt": "2026-11-25T11:10:16.775Z"
+    },
+    "@ds-hu/dsh-auto-task-center@0.6.0": {
+      "integrity": "sha512-R4J9IURIYWIQ0Upz0mVK7CV0IPmqBWHCgacuwvehrWoyesMCR/+83+hoFOrtwS6HBhY8srz/aS/1uCUK866tJA==",
+      "size": 702926,
+      "warmedAt": "2026-11-25T11:10:17.957Z"
+    },
+    "jimp@1.6.1": {
+      "integrity": "sha512-hNQh6rZtWfSVWSNVmvq87N5BPJsNH7k7I7qyrXf9DOma9xATQk3fsyHazCQe51nCjdkoWdTmh0vD7bjVSLoxxw==",
+      "size": 782322,
+      "warmedAt": "2026-11-25T11:10:57.339Z"
+    },
+    "@jimp/core@1.6.1": {
+      "integrity": "sha512-+BoKC5G6hkrSy501zcJ2EpfnllP+avPevcBfRcZe/CW+EwEfY6X1EZ8QWyT7NpDIvEEJb1fdJnMMfUnFkxmw9A==",
+      "size": 37042,
+      "warmedAt": "2026-11-25T11:10:57.720Z"
+    },
+    "@jimp/diff@1.6.1": {
+      "integrity": "sha512-YkKDPdHjLgo1Api3+Bhc0GLAygldlpt97NfOKoNg1U6IUNXA6X2MgosCjPfSBiSvJvrrz1fsIR+/4cfYXBI/HQ==",
+      "size": 5049,
+      "warmedAt": "2026-11-25T11:10:58.418Z"
+    },
+    "@jimp/types@1.6.1": {
+      "integrity": "sha512-leI7YbveTNi565m910XgIOwXyuu074H5qazAD1357HImJSv2hqxnWXpwxQbadGWZ7goZRYBDZy5lpqud0p7q5w==",
+      "size": 4386,
+      "warmedAt": "2026-11-25T11:10:58.718Z"
+    },
+    "@jimp/utils@1.6.1": {
+      "integrity": "sha512-veFPRd93FCnS7AgmCkPgARVGoDRrJ9cm1ujuNyA+UfQ5VKbED2002sm5XfFLFwTsKC8j04heTrwe+tU1dluXOw==",
+      "size": 8514,
+      "warmedAt": "2026-11-25T11:10:59.011Z"
+    },
+    "@jimp/js-bmp@1.6.1": {
+      "integrity": "sha512-xzWzNT4/u5zGrTT3Tme9sGU7YzIKxi13+BCQwLqACbt5DXf9SAfdzRkopZQnmDko+6In5nqaT89Gjs43/WdnYQ==",
+      "size": 149364,
+      "warmedAt": "2026-11-25T11:10:59.279Z"
+    },
+    "@jimp/js-gif@1.6.1": {
+      "integrity": "sha512-YjY2W26rQa05XhanYhRZ7dingCiNN+T2Ymb1JiigIbABY0B28wHE3v3Cf1/HZPWGu0hOg36ylaKgV5KxF2M58w==",
+      "size": 4200,
+      "warmedAt": "2026-11-25T11:10:59.529Z"
+    },
+    "@jimp/js-png@1.6.1": {
+      "integrity": "sha512-SZ/KVhI5UjcSzzlXsXdIi/LhJ7UShf2NkMOtVrbZQcGzsqNtynAelrOXeoTxcanfVqmNhAoVHg8yR2cYoqrYjA==",
+      "size": 7834,
+      "warmedAt": "2026-11-25T11:10:59.797Z"
+    },
+    "@jimp/js-jpeg@1.6.1": {
+      "integrity": "sha512-HT9H3yOmlOFzYmdI15IYdfy6ggQhSRIaHeA+OTJSEORXBqEo97sUZu/DsgHIcX5NJ7TkJBTgZ9BZXsV6UbsyMg==",
+      "size": 4302,
+      "warmedAt": "2026-11-25T11:11:00.056Z"
+    },
+    "@jimp/js-tiff@1.6.1": {
+      "integrity": "sha512-jDG/eJquID1M4MBlKMmDRBmz2TpXMv7TUyu2nIRUxhlUc2ogC82T+VQUkca9GJH1BBJ9dx5sSE5dGkWNjIbZxw==",
+      "size": 4471,
+      "warmedAt": "2026-11-25T11:11:00.301Z"
+    },
+    "@jimp/plugin-blit@1.6.1": {
+      "integrity": "sha512-MwnI7C7K81uWddY9FLw1fCOIy6SsPIUftUz36Spt7jisCn8/40DhQMlSxpxTNelnZb/2SnloFimQfRZAmHLOqQ==",
+      "size": 838702,
+      "warmedAt": "2026-11-25T11:11:00.649Z"
+    },
+    "@jimp/plugin-blur@1.6.1": {
+      "integrity": "sha512-lIo7Tzp5jQu30EFFSK/phXANK3citKVEjepDjQ6ljHoIFtuMRrnybnmI2Md24ulvWlDaz+hh3n6qrMb8ydwhZQ==",
+      "size": 216527,
+      "warmedAt": "2026-11-25T11:11:00.961Z"
+    },
+    "@jimp/plugin-crop@1.6.1": {
+      "integrity": "sha512-EerRSLlclXyKDnYc/H9w/1amZW7b7v3OGi/VlerPd2M/pAu5X8TkyYWtfqYCXnNp1Ixtd8oCo9zGfY9zoXT4rg==",
+      "size": 11679,
+      "warmedAt": "2026-11-25T11:11:01.251Z"
+    },
+    "@jimp/plugin-flip@1.6.1": {
+      "integrity": "sha512-ws38W/sGj7LobNRayQ83garxiktOyWxM5vO/y4a/2cy9v65SLEUzVkrj+oeAaUSSObdz4HcCEla7XtGlnAGAaA==",
+      "size": 4890,
+      "warmedAt": "2026-11-25T11:11:01.562Z"
+    },
+    "@jimp/plugin-hash@1.6.1": {
+      "integrity": "sha512-sZt6ZcMX6i8vFWb4GYnw0pR/o9++ef0dTVcboTB5B/g7nrxCODIB4wfEkJ/YqZM5wUvol77K1qeS0/rVO6z21A==",
+      "size": 12128,
+      "warmedAt": "2026-11-25T11:11:01.817Z"
+    },
+    "@jimp/plugin-mask@1.6.1": {
+      "integrity": "sha512-SIG0/FcmEj3tkwFxc7fAGLO8o4uNzMpSOdQOhbCgxefQKq5wOVMk9BQx/sdMPBwtMLr9WLq0GzLA/rk6t2v20A==",
+      "size": 6423,
+      "warmedAt": "2026-11-25T11:11:02.121Z"
+    },
+    "@jimp/plugin-color@1.6.1": {
+      "integrity": "sha512-LtUN1vAP+LRlZAtTNVhDRSiXx+26Kbz3zJaG6a5k59gQ95jgT5mknnF8lxkHcqJthM4MEk3/tPxkdJpEybyF/A==",
+      "size": 304473,
+      "warmedAt": "2026-11-25T11:11:02.494Z"
+    },
+    "@jimp/plugin-cover@1.6.1": {
+      "integrity": "sha512-hZytnsth0zoll6cPf434BrT+p/v569Wr5tyO6Dp0dH1IDPhzhB5F38sZGMLDo7bzQiN9JFVB3fxkcJ/WYCJ3Mg==",
+      "size": 6555,
+      "warmedAt": "2026-11-25T11:11:02.805Z"
+    },
+    "@jimp/plugin-print@1.6.1": {
+      "integrity": "sha512-BYVz/X3Xzv8XYilVeDy11NOp0h7BTDjlOtu0BekIFHP1yHVd24AXNzbOy52XlzYZWQ0Dl36HOHEpl/nSNrzc6w==",
+      "size": 1224531,
+      "warmedAt": "2026-11-25T11:11:03.158Z"
+    },
+    "@jimp/plugin-circle@1.6.1": {
+      "integrity": "sha512-kK1PavY6cKHNNKce37vdV4Tmpc1/zDKngGoeOV3j+EMatoHFZUinV3s6F9aWryPs3A0xhCLZgdJ6Zeea1d5LCQ==",
+      "size": 5488,
+      "warmedAt": "2026-11-25T11:11:03.445Z"
+    },
+    "@jimp/plugin-dither@1.6.1": {
+      "integrity": "sha512-+2V+GCV2WycMoX1/z977TkZ8Zq/4MVSKElHYatgUqtwXMi2fDK2gKYU2g9V39IqFvTJsTIsK0+58VFz/ROBVew==",
+      "size": 3817,
+      "warmedAt": "2026-11-25T11:11:03.754Z"
+    },
+    "@jimp/plugin-resize@1.6.1": {
+      "integrity": "sha512-CLkrtJoIz2HdWnpYiN6p8KYcPc00rCH/SUu6o+lfZL05Q4uhecJlnvXuj9x+U6mDn3ldPmJj6aZqMHuUJzdVqg==",
+      "size": 27797,
+      "warmedAt": "2026-11-25T11:11:04.050Z"
+    },
+    "@jimp/plugin-rotate@1.6.1": {
+      "integrity": "sha512-nOjVjbbj705B02ksysKnh0POAwEBXZtJ9zQ5qC+X7Tavl3JNn+P3BzQovbBxLPSbUSld6XID9z5ijin4PtOAUg==",
+      "size": 13145,
+      "warmedAt": "2026-11-25T11:11:04.344Z"
+    },
+    "@jimp/plugin-contain@1.6.1": {
+      "integrity": "sha512-m0qhrfA8jkTqretGv4w+T/ADFR4GwBpE0sCOC2uJ0dzr44/ddOMsIdrpi89kabqYiPYIrxkgdCVCLm3zn1Vkkg==",
+      "size": 6941,
+      "warmedAt": "2026-11-25T11:11:04.656Z"
+    },
+    "@jimp/plugin-fisheye@1.6.1": {
+      "integrity": "sha512-XtS5ZyoZ0vxZxJ6gkqI63SivhtI58vX95foMPM+cyzYkRsJXMOYCr8DScxF5bp4Xr003NjYm/P+7+08tibwzHA==",
+      "size": 5221,
+      "warmedAt": "2026-11-25T11:11:04.943Z"
+    },
+    "@jimp/plugin-displace@1.6.1": {
+      "integrity": "sha512-K07QVl7xQwIfD6KfxRV/c3E9e7ZBXxUXdWuvoTWcKHL2qV48MOF5Nqbz/aJW4ThnQARIsxvYlZjPFiqkCjlU+g==",
+      "size": 4217,
+      "warmedAt": "2026-11-25T11:11:05.241Z"
+    },
+    "@jimp/plugin-quantize@1.6.1": {
+      "integrity": "sha512-J2En9PLURfP+vwYDtuZ9T8yBW6BWYZBScydAjRiPBmJfEhTcNQqiiQODrZf7EqbbX/Sy5H6dAeRiqkgoV9N6Ww==",
+      "size": 97301,
+      "warmedAt": "2026-11-25T11:11:05.504Z"
+    },
+    "@jimp/plugin-threshold@1.6.1": {
+      "integrity": "sha512-JOKv9F8s6tnVLf4sB/2fF0F339EFnHvgEdFYugO6VhowKLsap0pEZmLyE/DlRnYtIj2RddHZVxVMp/eKJ04l2Q==",
+      "size": 369263,
+      "warmedAt": "2026-11-25T11:11:05.813Z"
+    },
+    "safer-buffer@2.1.2": {
+      "integrity": "sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==",
+      "size": 12035,
+      "warmedAt": "2026-11-25T11:11:05.839Z"
+    },
+    "mime@3.0.0": {
+      "integrity": "sha512-jSCU7/VB1loIWBZe14aEYHU/+1UMEHoaO7qxCOVJOw9GgH72VAWppxNcjU+x9a2k3GSIBXNKxXQFqRvvZ7vr3A==",
+      "size": 18690,
+      "warmedAt": "2026-11-25T11:11:06.091Z"
+    },
+    "file-type@21.3.4": {
+      "integrity": "sha512-Ievi/yy8DS3ygGvT47PjSfdFoX+2isQueoYP1cntFW1JLYAuS4GD7NUPGg4zv2iZfV52uDyk5w5Z0TdpRS6Q1g==",
+      "size": 34124,
+      "warmedAt": "2026-11-25T11:11:06.381Z"
+    },
+    "await-to-js@3.0.0": {
+      "integrity": "sha512-zJAaP9zxTcvTHRlejau3ZOY4V7SRpiByf3/dxx2uyKxxor19tpmpV2QRsTKikckwhaPmr2dVpxxMr7jOCYVp5g==",
+      "size": 406175,
+      "warmedAt": "2026-11-25T11:11:06.637Z"
+    },
+    "exif-parser@0.1.12": {
+      "integrity": "sha512-c2bQfLNbMzLPmzQuOr8fy0csy84WmwnER81W88DzTp9CYNPJ6yzOj2EZAh9pywYpqHnshVLHQJ8WzldAyfY+Iw==",
+      "size": 342026,
+      "warmedAt": "2026-11-25T11:11:06.889Z"
+    },
+    "@jimp/file-ops@1.6.1": {
+      "integrity": "sha512-T+gX6osHjprbDRad0/B71Evyre7ZdVY1z/gFGEG9Z8KOtZPKboWvPeP2UjbZYWQLy9UKCPQX1FNAnDiOPkJL7w==",
+      "size": 3293,
+      "warmedAt": "2026-11-25T11:11:07.137Z"
+    },
+    "pixelmatch@5.3.0": {
+      "integrity": "sha512-o8mkY4E/+LNUf6LzX96ht6k6CEDi65k9G2rjMtBe9Oo+VPKSvl+0GKHuH/AlG+GA5LPG/i5hrekkxUc3s2HU+Q==",
+      "size": 5916,
+      "warmedAt": "2026-11-25T11:11:07.396Z"
+    },
+    "zod@3.25.76": {
+      "integrity": "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==",
+      "size": 583600,
+      "warmedAt": "2026-11-25T11:11:07.433Z"
+    },
+    "tinycolor2@1.6.0": {
+      "integrity": "sha512-XPaBkWQJdsf3pLKJV9p4qN/S+fm2Oj8AIPo1BTUhg5oxkvm9+SVEGFdhyOz7tTdUTfvxMiAs4sp6/eZO2Ew+pw==",
+      "size": 62909,
+      "warmedAt": "2026-11-25T11:11:07.673Z"
+    },
+    "bmp-ts@1.2.0": {
+      "integrity": "sha512-+4SpFsTOqmFCmfhyDRVp1p9B6TTKmMXalz3HQDI8KZnK5EK0C1HqxLyHcTL/AMivqy0jrd74JLQ1sTbsl4cwIA==",
+      "size": 18648,
+      "warmedAt": "2026-11-25T11:11:07.925Z"
+    },
+    "omggif@1.0.10": {
+      "integrity": "sha512-LMJTtvgc/nugXj0Vcrrs68Mn2D1r0zf630VNtqtpI1FEO7e+O9FP4gqs9AcnBaSEeoHIPm28u6qgPR0oyEpGSw==",
+      "size": 12117,
+      "warmedAt": "2026-11-25T11:11:08.172Z"
+    },
+    "gifwrap@0.10.1": {
+      "integrity": "sha512-2760b1vpJHNmLzZ/ubTtNnEx5WApN/PYWJvXvgS+tL1egTTthayFYIQQNi136FLEDcN/IyEY2EcGpIITD6eYUw==",
+      "size": 5892313,
+      "warmedAt": "2026-11-25T11:11:08.675Z"
+    },
+    "pngjs@7.0.0": {
+      "integrity": "sha512-LKWqWJRhstyYo9pGvgor/ivk2w94eSjE3RGVuzLGlr3NmD8bf7RcYGze1mNdEHRP6TRP6rMuDHk5t44hnTRyow==",
+      "size": 160939,
+      "warmedAt": "2026-11-25T11:11:08.925Z"
+    },
+    "jpeg-js@0.4.4": {
+      "integrity": "sha512-WZzeDOEtTOBK4Mdsar0IqEU5sMr3vSV2RqkAIzUEV2BHnUfKGyswWFPFwK5EeDo93K3FohSHbLAjj0s1Wzd+dg==",
+      "size": 21818,
+      "warmedAt": "2026-11-25T11:11:09.163Z"
+    },
+    "utif2@4.1.0": {
+      "integrity": "sha512-+oknB9FHrJ7oW7A2WZYajOcv4FcDR4CfoGB0dPNfxbi4GO05RRnFmt5oa23+9w32EanrYcSJWspUiJkLMs+37w==",
+      "size": 34612,
+      "warmedAt": "2026-11-25T11:11:09.406Z"
+    },
+    "any-base@1.1.0": {
+      "integrity": "sha512-uMgjozySS8adZZYePpaWs8cxB9/kdzmpX6SgJZ+wbz1K5eYk5QMYDVJaZKhxyIHUdnnJkfR7SVgStgH7LkGUyg==",
+      "size": 5340,
+      "warmedAt": "2026-11-25T11:11:09.649Z"
+    },
+    "parse-bmfont-xml@1.1.6": {
+      "integrity": "sha512-0cEliVMZEhrFDwMh4SxIyVJpqYoOWDJ9P895tFuS+XuNzI5UBmBk5U5O4KuJdTnZpSBI4LFA2+ZiJaiwfSwlMA==",
+      "size": 3762,
+      "warmedAt": "2026-11-25T11:11:09.945Z"
+    },
+    "parse-bmfont-ascii@1.0.6": {
+      "integrity": "sha512-U4RrVsUFCleIOBsIGYOMKjn9PavsGOXxbvYGtMOEfnId0SVNsgehXh1DxUdVPLoxd5mvcEtvmKs2Mmf0Mpa1ZA==",
+      "size": 2169,
+      "warmedAt": "2026-11-25T11:11:10.192Z"
+    },
+    "simple-xml-to-json@1.2.7": {
+      "integrity": "sha512-mz9VXphOxQWX3eQ/uXCtm6upltoN0DLx8Zb5T4TFC4FHB7S9FDPGre8CfLWqPWQQH/GrQYd2AXhhVM5LDpYx6Q==",
+      "size": 12796,
+      "warmedAt": "2026-11-25T11:11:10.454Z"
+    },
+    "parse-bmfont-binary@1.0.6": {
+      "integrity": "sha512-GxmsRea0wdGdYthjuUeWTMWPqm2+FAd4GI8vCvhgJsFnoGhTrLhXDDupwTo7rXVAgaLIGoVHDZS9p/5XbSqeWA==",
+      "size": 2909,
+      "warmedAt": "2026-11-25T11:11:10.689Z"
+    },
+    "image-q@4.0.0": {
+      "integrity": "sha512-PfJGVgIfKQJuq3s0tTDOKtztksibuUEbJQIYT3by6wctQo+Rdlh7ef4evJ5NCdxY4CfMbvFkocEwbl4BF8RlJw==",
+      "size": 167974,
+      "warmedAt": "2026-11-25T11:11:11.410Z"
+    },
+    "strtok3@10.8.0": {
+      "integrity": "sha512-e6bW3fD6V01DPmcbLfNtn0cjsiHvTKS/hivgbzqYMfHb/nLes4QQ0H5QBxlkPQayF4xv08AvlSgptGwN86Eemw==",
+      "size": 31611,
+      "warmedAt": "2026-11-25T11:11:11.707Z"
+    },
+    "token-types@6.2.0": {
+      "integrity": "sha512-s9euYHM//T3loJtbNUYdbAzsMlvKBeRS+XCLFy+UGosMQH19Hwjap5k19i4PPAEJJBsVIpMpVTxl4fIqCuNfUg==",
+      "size": 5651,
+      "warmedAt": "2026-11-25T11:11:11.966Z"
+    },
+    "uint8array-extras@1.6.0": {
+      "integrity": "sha512-8iAasVS4wUx0gPLjH8Xtz2PeDzTSiy8QiLGu2DT3X5GU+egFEQhpnbtkehbAwjvDcxIERmCYcysiODFmE3Ud0Q==",
+      "size": 6469,
+      "warmedAt": "2026-11-25T11:11:12.241Z"
+    },
+    "@tokenizer/inflate@0.4.1": {
+      "integrity": "sha512-2mAv+8pkG6GIZiF1kNg1jAjh27IDxEPKwdGul3snfztFerfPGI1LjDezZp3i7BElXompqEtPmoPx6c2wgtWsOA==",
+      "size": 7797,
+      "warmedAt": "2026-11-25T11:11:12.514Z"
+    },
+    "pngjs@6.0.0": {
+      "integrity": "sha512-TRzzuFRRmEoSW/p1KVAmiOgPco2Irlah+bGFCeNfJXxxYGwSw7YwAOAcd7X28K/m5bjBWKsC29KyoMfHbypayg==",
+      "size": 157131,
+      "warmedAt": "2026-11-25T11:11:12.538Z"
+    },
+    "pako@1.0.11": {
+      "integrity": "sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==",
+      "size": 204482,
+      "warmedAt": "2026-11-25T11:11:12.795Z"
+    },
+    "xml-parse-from-string@1.0.1": {
+      "integrity": "sha512-ErcKwJTF54uRzzNMXq2X5sMIy88zJvfN2DmdoQvy7PAFJ+tPRU6ydWuOKNMyfmOjdyBQTFREi60s0Y0SyI0G0g==",
+      "size": 2094,
+      "warmedAt": "2026-11-25T11:11:13.033Z"
+    },
+    "xml2js@0.5.0": {
+      "integrity": "sha512-drPFnkQJik/O+uPKpqSgr22mpuFHqKdbS835iAQrUC73L2F5WkboIRd63ai/2Yg6I1jzifPFKH2NTK+cfglkIA==",
+      "size": 13141,
+      "warmedAt": "2026-11-25T11:11:13.295Z"
+    },
+    "@types/node@16.9.1": {
+      "integrity": "sha512-QpLcX9ZSsq3YYUUnD3nFDY8H7wctAhQj/TFKL8Ya8v5fMm3CFXxo8zStsLAl780ltoYoo1WvKUVGBQK+1ifr7g==",
+      "size": 298937,
+      "warmedAt": "2026-11-25T11:11:14.432Z"
+    },
+    "@tokenizer/token@0.3.0": {
+      "integrity": "sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==",
+      "size": 1529,
+      "warmedAt": "2026-11-25T11:11:14.688Z"
+    },
+    "ieee754@1.2.1": {
+      "integrity": "sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==",
+      "size": 2886,
+      "warmedAt": "2026-11-25T11:11:14.923Z"
+    },
+    "@borewit/text-codec@0.2.3": {
+      "integrity": "sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw==",
+      "size": 5117,
+      "warmedAt": "2026-11-25T11:11:15.172Z"
+    },
+    "debug@4.4.3": {
+      "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+      "size": 13449,
+      "warmedAt": "2026-11-25T11:11:15.874Z"
+    },
+    "sax@1.6.1": {
+      "integrity": "sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==",
+      "size": 16800,
+      "warmedAt": "2026-11-25T11:11:16.127Z"
+    },
+    "xmlbuilder@11.0.1": {
+      "integrity": "sha512-fDlsI/kFEx7gLvbecc0/ohLG50fugQp8ryHzMTuW9vSa1GJ0XYWKnhsUx7oie3G98+r56aTQIUB4kht42R3JvA==",
+      "size": 28784,
+      "warmedAt": "2026-11-25T11:11:16.379Z"
+    },
+    "ms@2.1.3": {
+      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+      "size": 2967,
+      "warmedAt": "2026-11-25T11:11:16.637Z"
+    }
+  },
+  "updatedAt": "2026-11-26T09:34:29.310Z"
+}
