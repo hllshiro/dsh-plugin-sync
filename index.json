@@ -314,6 +314,22 @@
           }
         }
       ]
+    },
+    {
+      "name": "@hllshiro/dsh-lanpost-bridge",
+      "title": {
+        "en": "@hllshiro/dsh-lanpost-bridge"
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1795683871,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
     }
   ]
 }

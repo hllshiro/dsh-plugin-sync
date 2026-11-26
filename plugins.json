@@ -251,7 +251,20 @@
       "repository": {
         "url": "git+https://github.com/ds-hu/dsh-auto-task-center.git"
       }
+    },
+    {
+      "name": "@hllshiro/dsh-lanpost-bridge",
+      "addedAt": "2026-11-26T09:48:41.370Z",
+      "version": "0.1.3",
+      "publishTimestamp": 1795683871,
+      "engines": {},
+      "integrity": "sha512-bGpqRLeUa1DK9+xSHY+Xy2a0uKyvHZpi3zzTnz52etM05O/SZMuGp2TqfH0dSFPd8IQ0Te5yq0OQtREE/5IYsQ==",
+      "warmed": true,
+      "seen": [
+        "0.1.3"
+      ],
+      "lastCheckedAt": "2026-11-26T09:48:41.372Z"
     }
   ],
-  "updatedAt": "2026-11-26T09:40:13.860Z"
+  "updatedAt": "2026-11-26T09:48:41.424Z"
 }
