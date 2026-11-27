@@ -115,6 +115,14 @@ robocopy "<外网 Verdaccio storage>" `
 npm view dsh-context version --registry http://npmjs.senjone.com/
 ```
 
+内网其他项目（非 DSH）也直接把这个 registry 写进项目的 `.npmrc` 即可：
+
+```ini
+registry=http://npmjs.senjone.com/
+```
+
+**必须用 `http`**：内网 Verdaccio 用自签证书，`https://` 会被 npm 的证书校验直接拦下（`SELF_SIGNED_CERT_IN_CHAIN`），装包失败；不要用 `NODE_TLS_REJECT_UNAUTHORIZED=0` 之类的方式绕过，那等于全局关掉证书校验。
+
 索引侧与包数据分开走：索引仓库发布在 `https://git.senjone.com/npm/dsh-plugin-catalog`（内网 Git，首次推送前先 `git remote add origin https://git.senjone.com/npm/dsh-plugin-catalog`），索引源 URL 固定为
 `https://git.senjone.com/npm/dsh-plugin-catalog/raw/branch/main/index.json`。DSH 要求索引 URL 直连 2xx、**不得 301/302**、UTF-8、不带凭据和 `#`。然后在 DSH「插件 → 实验性插件 → 自定义插件索引 → 发现」里添加该 URL。
 
