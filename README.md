@@ -6,7 +6,7 @@
 
 | 位置 | 做什么 |
 |---|---|
-| 外网机器 | 用 Verdaccio（`http://192.168.2.8:4873/`）代理 npm，需要什么包就装一次，字节落在它的 storage 里 |
+| 外网机器 | 用 Verdaccio（`<verdaccio>`）代理 npm，需要什么包就装一次，字节落在它的 storage 里 |
 | 本仓库 | 维护 DSH 插件清单、暖插件及其依赖闭包、生成 `index.json` |
 | 内网 | 把外网 Verdaccio 的 storage 增量合并进内网共享目录，再 `git pull` 拿索引 |
 
@@ -19,7 +19,7 @@
 这只依赖 Verdaccio 本身，不需要本工具。任意项目在外网机器上加一个 `.npmrc`：
 
 ```ini
-registry=http://192.168.2.8:4873/
+registry=<verdaccio>
 ```
 
 然后正常 `npm install` / `pnpm install` 一次。Verdaccio 按需回源下载，把 metadata 和 tarball 都落进 storage；之后再装同一个包不会再出网。lockfile 里锁定的版本，照常装一遍就会被缓存。
@@ -27,7 +27,7 @@ registry=http://192.168.2.8:4873/
 - 私有 scope 沿用 `~/.npmrc` 里的 `@hllshiro:registry=...` 和 `_authToken`，不加也能装公共包。
 - 缓存是「被请求过才有」：想覆盖一批包，就带着 lockfile 在外网装一遍。抽查某个包是否已缓存：
   ```bash
-  npm view <pkg> version --registry http://192.168.2.8:4873/
+  npm view <pkg> version --registry <verdaccio>
   ```
 - **靠 postinstall 拉三方资源的包建议换掉**：tarball 会被缓存，但安装脚本里再从 GitHub / CDN 下载的二进制或数据不会进 storage，到内网就装不动。典型是 electron、puppeteer、sharp、node-sass、esbuild 这类「包本身很小、运行时下载大文件」的包。换一个纯 npm 分发的实现，或者在内网配好镜像/离线资源；判断方法是看包有没有 `postinstall`/`install` 脚本并且在里面下载东西。
 - pnpm 读同一个 `.npmrc`；它的本地 store 只是硬链接复用，首次下载仍然经过 Verdaccio。
@@ -41,7 +41,7 @@ DSH 插件就是普通 npm 包，额外要求是 packument 完整保留 `dsh.bun
 #### 快速开始
 
 ```bash
-node dsh-mirror.mjs init --source http://192.168.2.8:4873/ \
+node dsh-mirror.mjs init --source <verdaccio> \
                          --target http://npmjs.senjone.com/ \
                          --dsh 0.2.2-rc.5
 
@@ -68,7 +68,7 @@ node dsh-mirror.mjs build                          # 生成 index.json 并自检
 
 ```json
 {
-  "sourceRegistry": "http://192.168.2.8:4873/",
+  "sourceRegistry": "<verdaccio>",
   "targetRegistry": "http://npmjs.senjone.com/",
   "dshVersion": "0.2.2-rc.5",
   "history": 1,

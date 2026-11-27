@@ -16,7 +16,7 @@
  *   build     生成 index.json 并做格式自检
  *
  * 用法示例：
- *   node dsh-mirror.mjs init --source http://192.168.2.8:4873/ --target http://<内网>/repository/npm-dsh/ --dsh 0.2.2-rc.5
+ *   node dsh-mirror.mjs init --source <verdaccio> --target http://<内网>/repository/npm-dsh/ --dsh 0.2.2-rc.5
  *   node dsh-mirror.mjs install dsh-rewind-plugin
  *   node dsh-mirror.mjs install dsh-n8n-plugin@0.4.0 --no-deps
  *   node dsh-mirror.mjs update --check
