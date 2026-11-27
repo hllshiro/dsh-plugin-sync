@@ -36,6 +36,8 @@ registry=<verdaccio>
 
 DSH 插件就是普通 npm 包，额外要求是 packument 完整保留 `dsh.bundle` 字段——所以插件源必须是可以原样保存元数据的 Verdaccio，**不能用会重建 packument 的 Nexus npm proxy**。
 
+`index.json` 是 DSH 专有的 format 1 索引（列出插件名、版本、tarball、`dsh.bundle` 等），与 npm 的 packument 无关——普通 npm 包缓存只看 storage，不需要它。
+
 本工具维护的是「要同步哪些插件、哪些版本」的清单，并把插件及其依赖闭包暖进同一个 Verdaccio。
 
 #### 快速开始
@@ -113,8 +115,8 @@ robocopy "<外网 Verdaccio storage>" `
 npm view dsh-context version --registry http://npmjs.senjone.com/
 ```
 
-索引侧：`git push` 本仓库后，用内网 Git 的 raw 地址当索引源，例如
-`http://<内网 git>/<owner>/<repo>/raw/branch/main/index.json`。DSH 要求索引 URL 直连 2xx、**不得 301/302**、UTF-8、不带凭据和 `#`。然后在 DSH「插件 → 实验性插件 → 自定义插件索引 → 发现」里添加该 URL。
+索引侧与包数据分开走：索引仓库发布在 `https://git.senjone.com/npm/dsh-plugin-catalog`（内网 Git，首次推送前先 `git remote add origin https://git.senjone.com/npm/dsh-plugin-catalog`），索引源 URL 固定为
+`https://git.senjone.com/npm/dsh-plugin-catalog/raw/branch/main/index.json`。DSH 要求索引 URL 直连 2xx、**不得 301/302**、UTF-8、不带凭据和 `#`。然后在 DSH「插件 → 实验性插件 → 自定义插件索引 → 发现」里添加该 URL。
 
 ## 日常同步流程
 
