@@ -1,0 +1,6 @@
+# 统一换行：仓库与工作区都按 LF 落盘（避免 Windows 上出现 CRLF 混入）
+* text=auto eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf

@@ -1,28 +1,48 @@
 # deepseek-plugin-sync
 
-把联网侧 Verdaccio 上的 DSH 插件，整理成「内网插件市场」可用的两样东西：
+**外网取包、内网同步**的工作台：外网 Verdaccio 当 npm 代理把包缓存到本地 storage，本工具负责 DSH 插件清单与索引，内网只要把 storage 目录合并过去就能离线安装。
 
-1. **暖缓存**：插件及其依赖闭包的 tarball 都已被请求过，落在源 Verdaccio 的 storage 里；
-   内网 registry 靠“服务数据增量同步”保持一致（本仓库不存 tarball，也不发布公共库）；
-2. `index.json` — 符合 DSH format 1 的插件索引，托管到内网 HTTP 后即可在 DSH「发现」页添加。
+两边各司其职：
 
-本目录就是完整项目，可直接 `git push` 到内网 Git 服务器。
-
-## 目录
-
-| 文件 | 说明 |
+| 位置 | 做什么 |
 |---|---|
-| `mirror.config.json` | 环境配置（源/目标 registry、DSH 版本、策略），手工维护 |
-| `plugins.json` | 插件清单（当前版本 + `seen` 审计），由命令维护 |
-| `index.json` | **交付物**，`build` 生成并自检，不要手改 |
-| `dsh-mirror.mjs` | 工具本体（Node ≥ 22，无第三方依赖） |
-| `tools/` | 辅助脚本：闭包核对、ASAR 读取、索引格式参考 |
+| 外网机器 | 用 Verdaccio（`http://192.168.2.8:4873/`）代理 npm，需要什么包就装一次，字节落在它的 storage 里 |
+| 本仓库 | 维护 DSH 插件清单、暖插件及其依赖闭包、生成 `index.json` |
+| 内网 | 把外网 Verdaccio 的 storage 增量合并进内网共享目录，再 `git pull` 拿索引 |
 
-## 快速开始
+本仓库不保存 tarball，也不发布公共包：源站 storage 是唯一事实来源，缺包只能回源重拉并重新同步。
+
+## 外网获取
+
+### npm（pnpm / yarn 同样适用）
+
+这只依赖 Verdaccio 本身，不需要本工具。任意项目在外网机器上加一个 `.npmrc`：
+
+```ini
+registry=http://192.168.2.8:4873/
+```
+
+然后正常 `npm install` / `pnpm install` 一次。Verdaccio 按需回源下载，把 metadata 和 tarball 都落进 storage；之后再装同一个包不会再出网。lockfile 里锁定的版本，照常装一遍就会被缓存。
+
+- 私有 scope 沿用 `~/.npmrc` 里的 `@hllshiro:registry=...` 和 `_authToken`，不加也能装公共包。
+- 缓存是「被请求过才有」：想覆盖一批包，就带着 lockfile 在外网装一遍。抽查某个包是否已缓存：
+  ```bash
+  npm view <pkg> version --registry http://192.168.2.8:4873/
+  ```
+- **靠 postinstall 拉三方资源的包建议换掉**：tarball 会被缓存，但安装脚本里再从 GitHub / CDN 下载的二进制或数据不会进 storage，到内网就装不动。典型是 electron、puppeteer、sharp、node-sass、esbuild 这类「包本身很小、运行时下载大文件」的包。换一个纯 npm 分发的实现，或者在内网配好镜像/离线资源；判断方法是看包有没有 `postinstall`/`install` 脚本并且在里面下载东西。
+- pnpm 读同一个 `.npmrc`；它的本地 store 只是硬链接复用，首次下载仍然经过 Verdaccio。
+
+### dsh
+
+DSH 插件就是普通 npm 包，额外要求是 packument 完整保留 `dsh.bundle` 字段——所以插件源必须是可以原样保存元数据的 Verdaccio，**不能用会重建 packument 的 Nexus npm proxy**。
+
+本工具维护的是「要同步哪些插件、哪些版本」的清单，并把插件及其依赖闭包暖进同一个 Verdaccio。
+
+#### 快速开始
 
 ```bash
 node dsh-mirror.mjs init --source http://192.168.2.8:4873/ \
-                         --target http://<内网>/repository/npm-dsh/ \
+                         --target http://npmjs.senjone.com/ \
                          --dsh 0.2.2-rc.5
 
 node dsh-mirror.mjs install dsh-rewind-plugin      # 取 dist-tags.latest
@@ -32,11 +52,11 @@ node dsh-mirror.mjs update                         # 推进指针（--check 只�
 node dsh-mirror.mjs build                          # 生成 index.json 并自检
 ```
 
-`install` 会对 `dependencies` + `optionalDependencies` 逐个暖一遍（GET 触发源 Verdaccio 落盘，字节算完校验收据即丢弃；`--no-deps` 只暖插件本体）。暖缓存不按任何本地状态短路——每次都真的发请求，由源站自己判断“有就本地返回、没有就回源补”。
+`install` 会对 `dependencies` + `optionalDependencies` 逐个暖一遍（GET 触发源 Verdaccio 落盘，字节算完校验收据即丢弃；`--no-deps` 只暖插件本体）。暖缓存不按任何本地状态短路——每次都真的发请求，由源站自己判断「有就本地返回、没有就回源补」。
 
-## 版本指针规则
+#### 版本指针规则
 
-`update` 只认 `dist-tags.latest`，不按“版本号最大”猜：
+`update` 只认 `dist-tags.latest`，不按「版本号最大」猜：
 
 - `latest` 比清单版本新 → 暖新版本、更新指针；
 - `latest` 回退（低于清单版本）→ 默认只告警、不降级（`allowDowngrade` 打开才动）；
@@ -44,12 +64,12 @@ node dsh-mirror.mjs build                          # 生成 index.json 并自检
 - 预发布版本默认跳过（`allowPrerelease` 打开才允许）；
 - 相等 → no-op（不碰 tarball）。
 
-## 配置字段
+#### 配置字段
 
 ```json
 {
   "sourceRegistry": "http://192.168.2.8:4873/",
-  "targetRegistry": "http://<内网>/repository/npm-dsh/",
+  "targetRegistry": "http://npmjs.senjone.com/",
   "dshVersion": "0.2.2-rc.5",
   "history": 1,
   "allowPrerelease": false,
@@ -60,19 +80,41 @@ node dsh-mirror.mjs build                          # 生成 index.json 并自检
 }
 ```
 
+- `sourceRegistry`：外网 Verdaccio，取元数据和暖 tarball 都问它。
+- `targetRegistry`：会写进索引的 `source.registry`，DSH 安装时优先问它，必须是内网可访问的 registry 地址。
 - `history: 1` 每包只列出当前版本；改 `"all"` 后索引会列出 `seen` 里的所有版本。
-- `targetRegistry` 会写进索引的 `source.registry`——DSH 安装时优先问它，所以必须是内网可访问的 registry 地址。
 - `paths.out` 默认 `.`，即 `index.json` 生成在项目根目录。
 
-## 发布到内网
+## 内网同步
 
-1. **registry 数据**：把外网 Verdaccio 的数据增量同步到内网 Verdaccio（两台同构服务，storage + `.verdaccio-db.json`）。
-   工具已把需要的 tarball 暖进源站 storage，同步过去就是完整数据。
-   插件源必须保留完整 packument（含 `dsh.bundle` 字段），因此**不要**用会重建元数据的 Nexus npm proxy 当插件源。
-2. **索引**：`git push` 本仓库到内网 Git，用它的 raw 地址当索引源，例如
-   `http://<内网 git>/<owner>/<repo>/raw/branch/main/index.json`。
-   DSH 要求索引 URL：直连 2xx、**不得 301/302**、UTF-8、不带凭据和 `#`。
-3. **DSH 侧**：插件 → 实验性插件 → 打开「自定义插件索引」→ 发现 → 添加索引源 URL。
+外网 Verdaccio 的 storage 目录，增量合并到内网共享：
+
+```
+外网：C:\Users\18037\AppData\Roaming\verdaccio\storage
+内网：\\192.168.0.21\repositories\npmjs\storage
+```
+
+在能同时访问两边的机器上（外网机器直接写共享即可）：
+
+```powershell
+robocopy "C:\Users\18037\AppData\Roaming\verdaccio\storage" `
+         "\\192.168.0.21\repositories\npmjs\storage" `
+         /E /XO /R:2 /W:2
+```
+
+- `/E` 带子目录；`/XO` 跳过内网已有且更新的文件，只补新增和变化的——tarball 不可变，实际效果就是「只增不减」。
+- **不要用 `/MIR`**：镜像模式会删掉内网独有的包（例如内网自己发布的）。
+- 如果连内网自研包（`@hllshiro/*` 这类本地 publish 的）也要同步，storage 根目录的 `.verdaccio-db.json` 一并合并——它记录本地发布包清单；纯代理缓存不依赖它。
+- 同步完内网 Verdaccio 不用重启（本地存储按请求读），但 `index.json` 要单独 `git push`：包数据走共享目录，索引走 Git。
+
+校验（在内网机器上）：
+
+```bash
+npm view dsh-context version --registry http://npmjs.senjone.com/
+```
+
+索引侧：`git push` 本仓库后，用内网 Git 的 raw 地址当索引源，例如
+`http://<内网 git>/<owner>/<repo>/raw/branch/main/index.json`。DSH 要求索引 URL 直连 2xx、**不得 301/302**、UTF-8、不带凭据和 `#`。然后在 DSH「插件 → 实验性插件 → 自定义插件索引 → 发现」里添加该 URL。
 
 ## 日常同步流程
 
@@ -83,7 +125,17 @@ node dsh-mirror.mjs build                 # 重建 index.json
 git add -A && git commit -m "sync plugins" && git push
 ```
 
-内网拉取仓库后，`index.json` 即为最新；registry 数据按第 1 步同步。
+再到外网机器上跑一次 `robocopy` 合并 storage，内网即可安装。
+
+## 目录
+
+| 文件 | 说明 |
+|---|---|
+| `mirror.config.json` | 环境配置（源/目标 registry、DSH 版本、策略），手工维护 |
+| `plugins.json` | 插件清单（当前版本 + `seen` 审计），由命令维护，也可手写 |
+| `index.json` | **交付物**，`build` 生成并自检，不要手改 |
+| `dsh-mirror.mjs` | 工具本体（Node ≥ 22，无第三方依赖） |
+| `tools/` | 辅助脚本：闭包核对、ASAR 读取、索引格式参考 |
 
 ## 辅助脚本（tools/）
 
@@ -101,3 +153,4 @@ git add -A && git commit -m "sync plugins" && git push
 - 不校验内网是否真的同步到了包——可在内网执行 `npm view <pkg> version --registry <内网>` 抽查。
 - 没有本地台账：依赖闭包是否暖过无法离线核对，只能在线跑 `check-closure`（或直接重跑 `install`）。
 - 不保留 tarball 副本：源站 storage 是唯一事实来源；上游删版后本地无法还原，只能回源重拉。
+- 只缓存「被请求过」的字节：postinstall 下载的三方资源不在缓存范围内（见上文 npm 一节）。
