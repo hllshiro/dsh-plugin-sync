@@ -18,9 +18,9 @@
         "en": "DeepSeek Harness Web GUI 的 n8n 工作流运维插件：设置页可管理多个 n8n 实例（每个实例一个别名 + 实例地址 + API Key，存储于 ~/.dsh/dsh-n8n-plugin.json），并提供 24 个 Agent 工具（n8n_instances、n8n_workflows、n8n_workflow_get/create/update/delete/publish/validate/clone/tags、n8n_executions、n8n_execution_g"
       },
       "author": "lchqi1998",
-      "homepage": "https://github.com/lchqi1998/dsh-n8n-plugin#readme",
+      "homepage": "https://github.com/lchqi1998/dsh-n8n-plugin",
       "repository": {
-        "url": "git+https://github.com/lchqi1998/dsh-n8n-plugin.git"
+        "url": "https://github.com/lchqi1998/dsh-n8n-plugin"
       },
       "versions": [
         {
@@ -45,9 +45,9 @@
         "en": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all"
       },
       "author": "ranxianglei",
-      "homepage": "https://github.com/ranxianglei/billion-context#readme",
+      "homepage": "https://github.com/ranxianglei/billion-context",
       "repository": {
-        "url": "git+https://github.com/ranxianglei/billion-context.git"
+        "url": "https://github.com/ranxianglei/billion-context"
       },
       "versions": [
         {
@@ -68,9 +68,9 @@
       "description": {
         "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(16 家,含 WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询"
       },
-      "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
+      "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
       "repository": {
-        "url": "git+https://github.com/Han-1413141/dsh-cost-meter.git"
+        "url": "https://github.com/Han-1413141/dsh-cost-meter"
       },
       "versions": [
         {
@@ -94,9 +94,9 @@
       "description": {
         "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
       },
-      "homepage": "https://github.com/DDDMUC/dsh-free-search#readme",
+      "homepage": "https://github.com/DDDMUC/dsh-free-search",
       "repository": {
-        "url": "git+https://github.com/DDDMUC/dsh-free-search.git"
+        "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
         {
@@ -121,9 +121,9 @@
         "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH"
       },
       "author": "MichengAI",
-      "homepage": "https://github.com/MichengAI/dsh-skills-manager#readme",
+      "homepage": "https://github.com/MichengAI/dsh-skills-manager",
       "repository": {
-        "url": "git+https://github.com/MichengAI/dsh-skills-manager.git"
+        "url": "https://github.com/MichengAI/dsh-skills-manager"
       },
       "versions": [
         {
@@ -148,9 +148,9 @@
         "en": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs."
       },
       "author": "MichengAI",
-      "homepage": "https://github.com/MichengAI/dsh-archive-manager#readme",
+      "homepage": "https://github.com/MichengAI/dsh-archive-manager",
       "repository": {
-        "url": "git+https://github.com/MichengAI/dsh-archive-manager.git"
+        "url": "https://github.com/MichengAI/dsh-archive-manager"
       },
       "versions": [
         {
@@ -174,9 +174,9 @@
       "description": {
         "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box."
       },
-      "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
+      "homepage": "https://github.com/omdsh-dev/dsh-mnemon",
       "repository": {
-        "url": "git+https://github.com/omdsh-dev/dsh-mnemon.git"
+        "url": "https://github.com/omdsh-dev/dsh-mnemon"
       },
       "versions": [
         {
@@ -200,9 +200,9 @@
       "description": {
         "en": "In-window conversation rewind with workspace file restore"
       },
-      "homepage": "https://github.com/SiriLee/dsh-rewind#readme",
+      "homepage": "https://github.com/SiriLee/dsh-rewind",
       "repository": {
-        "url": "git+https://github.com/SiriLee/dsh-rewind.git"
+        "url": "https://github.com/SiriLee/dsh-rewind"
       },
       "versions": [
         {
@@ -229,7 +229,7 @@
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "repository": {
-        "url": "git+https://github.com/bowenliang123/dsh-context.git"
+        "url": "https://github.com/bowenliang123/dsh-context"
       },
       "versions": [
         {
@@ -255,7 +255,7 @@
       },
       "homepage": "https://dshmarket.com",
       "repository": {
-        "url": "git+https://github.com/dsh-market/dsh-market.git"
+        "url": "https://github.com/dsh-market/dsh-market"
       },
       "versions": [
         {
@@ -277,9 +277,9 @@
         "en": "Starts DeepSeek Harness automatically with Windows, and adds a Settings > General switch plus a dsh_autostart tool to inspect, enable or disable the startup entry."
       },
       "author": "lolitakawayi",
-      "homepage": "https://github.com/lolitakawayi/dsh-harness-autostart#readme",
+      "homepage": "https://github.com/lolitakawayi/dsh-harness-autostart",
       "repository": {
-        "url": "git+https://github.com/lolitakawayi/dsh-harness-autostart.git"
+        "url": "https://github.com/lolitakawayi/dsh-harness-autostart"
       },
       "versions": [
         {
@@ -300,9 +300,9 @@
       "description": {
         "en": "Task Center for the DeepSeek Harness Web GUI: create and manage Host-wide scheduled and webhook tasks from a sidebar page or the right sidebar, delivered into a new session in any workspace or into an existing session, plus a 任务管理 agent preset."
       },
-      "homepage": "https://github.com/ds-hu/dsh-auto-task-center#readme",
+      "homepage": "https://github.com/ds-hu/dsh-auto-task-center",
       "repository": {
-        "url": "git+https://github.com/ds-hu/dsh-auto-task-center.git"
+        "url": "https://github.com/ds-hu/dsh-auto-task-center"
       },
       "versions": [
         {
@@ -340,9 +340,9 @@
         "en": "Claude Code Desktop theme for DeepSeek Harness (dsh) web GUI — visual & interaction overhaul"
       },
       "author": "Nwflower",
-      "homepage": "https://github.com/Nwflower/dsh-claude-style#readme",
+      "homepage": "https://github.com/Nwflower/dsh-claude-style",
       "repository": {
-        "url": "git+https://github.com/Nwflower/dsh-claude-style.git"
+        "url": "https://github.com/Nwflower/dsh-claude-style"
       },
       "versions": [
         {
@@ -363,9 +363,9 @@
       "description": {
         "en": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio."
       },
-      "homepage": "https://github.com/duhu2000/dsh-mcp-connector#readme",
+      "homepage": "https://github.com/duhu2000/dsh-mcp-connector",
       "repository": {
-        "url": "git+https://github.com/duhu2000/dsh-mcp-connector.git"
+        "url": "https://github.com/duhu2000/dsh-mcp-connector"
       },
       "versions": [
         {
@@ -387,9 +387,9 @@
         "en": "两幕启动动画（默认档案暖白 + 鲸鱼娘扫描睁眼，2K/4K 可切），支持导入视频/图片、三段转场、11→6 套配音音色与 5 种声音效果、聊天背景/循环视频、内置 iframe 启动模板（全景大肥鱼-含彩蛋版）与更新前自动回滚。"
       },
       "author": "沈宏宏 · LeeRolling",
-      "homepage": "https://github.com/LeeRolling/dsh-boot-suite#readme",
+      "homepage": "https://github.com/LeeRolling/dsh-boot-suite",
       "repository": {
-        "url": "git+https://github.com/LeeRolling/dsh-boot-suite.git"
+        "url": "https://github.com/LeeRolling/dsh-boot-suite"
       },
       "versions": [
         {

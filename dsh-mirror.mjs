@@ -227,8 +227,18 @@ class Mirror {
   async load() {
     this.manifest = await readJson(this.manifestFile, { schema: SCHEMA, plugins: [] });
     if (!Array.isArray(this.manifest.plugins)) this.manifest.plugins = [];
+    this.migrated = false;
     for (const p of this.manifest.plugins) {
-      if (p.cached !== undefined) { p.warmed = p.cached; delete p.cached; }
+      if (p.cached !== undefined) { p.warmed = p.cached; delete p.cached; this.migrated = true; }
+      const repo = normalizeRepository(p.repository);
+      if (p.repository && !repo) { delete p.repository; this.migrated = true; } else if (repo) {
+        if (JSON.stringify(repo) !== JSON.stringify(p.repository)) this.migrated = true;
+        p.repository = repo;
+      }
+      const home = normalizeHomepage(p.homepage);
+      if (p.homepage && !home) { delete p.homepage; this.migrated = true; } else if (home && home !== p.homepage) {
+        p.homepage = home; this.migrated = true;
+      }
     }
     await mkdir(this.outDir, { recursive: true });
   }
@@ -327,12 +337,8 @@ class Mirror {
     return {
       description: pick(manifest.description),
       author: pick(manifest.author?.name) || pick(manifest.author),
-      homepage: pick(manifest.homepage),
-      repository: manifest.repository
-        ? typeof manifest.repository === 'string'
-          ? { url: manifest.repository }
-          : { url: manifest.repository.url, directory: manifest.repository.directory }
-        : undefined,
+      homepage: normalizeHomepage(pick(manifest.homepage)),
+      repository: normalizeRepository(manifest.repository),
     };
   }
 
@@ -470,6 +476,7 @@ class Mirror {
   async build({ validateOnly = false } = {}) {
     if (!validateOnly) {
       if (!this.target) throw new Error('config.targetRegistry is empty; set it to your intranet registry URL');
+      if (this.migrated) await this.save();
       const plugins = [];
       for (const p of this.manifest.plugins) {
         if (!p.version) throw new Error(`plugin ${p.name} has no version`);
@@ -522,6 +529,40 @@ function localize(value, requireEn = false) {
   return { en: String(value) };
 }
 
+/**
+ * npm 在 packument 里会把 repository.url 规范成 `git+https://host/path.git`，
+ * 而 DSH 索引只接受 http:/https:。这里统一成官网索引的写法：
+ * 去 git+ / 去 .git / git://、ssh://、git@host:path、github:owner/repo 一律转 https。
+ */
+function normalizeRepoUrl(value) {
+  if (typeof value !== 'string') return undefined;
+  let url = value.trim();
+  if (!url) return undefined;
+  url = url.replace(/^git\+/i, '');
+  let m = /^github:([^/\s]+)\/(.+)$/i.exec(url);
+  if (m) url = `https://github.com/${m[1]}/${m[2]}`;
+  else if ((m = /^ssh:\/\/(?:[^@/]+@)?([^/:]+)(?::\d+)?\/(.+)$/i.exec(url))) url = `https://${m[1]}/${m[2]}`;
+  else if ((m = /^git:\/\/([^/]+)\/(.+)$/i.exec(url))) url = `https://${m[1]}/${m[2]}`;
+  else if ((m = /^[^@/\s]+@([^:/\s]+):(.+)$/.exec(url))) url = `https://${m[1]}/${m[2]}`;
+  url = url.replace(/\.git$/i, '').replace(/\/+$/, '');
+  return /^https?:\/\/[^\s]+$/i.test(url) ? url : undefined;
+}
+
+function normalizeRepository(repository) {
+  if (!repository) return undefined;
+  const url = normalizeRepoUrl(typeof repository === 'string' ? repository : repository.url);
+  if (!url) return undefined;
+  const directory = typeof repository === 'object' ? repository.directory : undefined;
+  return directory ? { url, directory } : { url };
+}
+
+/** npm 的 homepage 常带 `#readme` 片段；DSH 允许，但官网索引里是干净的 URL。 */
+function normalizeHomepage(value) {
+  if (typeof value !== 'string') return undefined;
+  const url = value.trim().replace(/#readme$/i, '');
+  return /^https?:\/\/[^\s]+$/i.test(url) ? url : undefined;
+}
+
 function parseSpec(spec) {
   const s = spec.trim();
   const at = s.lastIndexOf('@');
@@ -541,6 +582,8 @@ function validateIndex(index) {
     if (names.has(p.name)) fail(`duplicate plugin name ${p.name}`);
     names.add(p.name);
     if (!Array.isArray(p.versions) || !p.versions.length) fail(`${p.name} has no versions`);
+    if (p.repository?.url && !/^https?:\/\//i.test(p.repository.url)) fail(`${p.name}: repository.url must use http: or https:`);
+    if (p.homepage && !/^https?:\/\//i.test(p.homepage)) fail(`${p.name}: homepage must use http: or https:`);
     const vs = new Set();
     for (const v of p.versions || []) {
       if (!parseSemver(v.version)) fail(`${p.name}: invalid version ${v.version}`);
