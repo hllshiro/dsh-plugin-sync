@@ -90,14 +90,14 @@ node dsh-mirror.mjs build                          # 生成 index.json 并自检
 外网 Verdaccio 的 storage 目录，增量合并到内网共享：
 
 ```
-外网：C:\Users\18037\AppData\Roaming\verdaccio\storage
+外网：<外网 Verdaccio 的 storage 目录>（位置由 Verdaccio 配置里的 storage 字段决定）
 内网：\\192.168.0.21\repositories\npmjs\storage
 ```
 
 在能同时访问两边的机器上（外网机器直接写共享即可）：
 
 ```powershell
-robocopy "C:\Users\18037\AppData\Roaming\verdaccio\storage" `
+robocopy "<外网 Verdaccio storage>" `
          "\\192.168.0.21\repositories\npmjs\storage" `
          /E /XO /R:2 /W:2
 ```
