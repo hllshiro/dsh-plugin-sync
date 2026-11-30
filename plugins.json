@@ -324,7 +324,28 @@
       "repository": {
         "url": "https://github.com/LayneChai/superpowers-dsh"
       }
+    },
+    {
+      "name": "dsh-auto-rerun",
+      "addedAt": "2026-11-30T02:41:09.559Z",
+      "version": "1.8.5",
+      "publishTimestamp": 1793431026,
+      "engines": {
+        "node": ">=20"
+      },
+      "integrity": "sha512-pKnh03sIH2pESbduJHzdbHnXhU4XO2FGoLUJiLWCxZSj73ToCTAg0mLDsYxnQCYW7bMMzTGGrpLDd6iFqM3XzQ==",
+      "warmed": true,
+      "seen": [
+        "1.8.5"
+      ],
+      "lastCheckedAt": "2026-11-30T02:41:09.560Z",
+      "description": "模型断连自动重跑：同一会话内守住当前模型一直重试直到跑通（免费模型易堵塞；退避封顶），只有订阅过期/key 失效这类死路报错才停；另可选回合级 followup 续跑与选模型重试（默认关），并在右侧栏提供运行状态与开关面板。Keep a turn alive across provider hiccups: retries the same model in-session until it succeeds, stops only on dead routes (expired subscription",
+      "author": "good-saltfish",
+      "homepage": "https://github.com/good-saltfish/dsh-auto-rerun",
+      "repository": {
+        "url": "https://github.com/good-saltfish/dsh-auto-rerun"
+      }
     }
   ],
-  "updatedAt": "2026-11-30T02:14:59.876Z"
+  "updatedAt": "2026-11-30T02:41:09.561Z"
 }
