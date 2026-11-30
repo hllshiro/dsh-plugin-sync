@@ -235,26 +235,6 @@
       }
     },
     {
-      "name": "@ds-hu/dsh-auto-task-center",
-      "addedAt": "2026-11-26T09:40:13.860Z",
-      "version": "0.6.0",
-      "publishTimestamp": 1794850195,
-      "engines": {
-        "node": ">=20.19.0"
-      },
-      "integrity": "sha512-R4J9IURIYWIQ0Upz0mVK7CV0IPmqBWHCgacuwvehrWoyesMCR/+83+hoFOrtwS6HBhY8srz/aS/1uCUK866tJA==",
-      "warmed": true,
-      "seen": [
-        "0.6.0"
-      ],
-      "lastCheckedAt": "2026-11-26T10:02:58.023Z",
-      "description": "Task Center for the DeepSeek Harness Web GUI: create and manage Host-wide scheduled and webhook tasks from a sidebar page or the right sidebar, delivered into a new session in any workspace or into an existing session, plus a 任务管理 agent preset.",
-      "homepage": "https://github.com/ds-hu/dsh-auto-task-center",
-      "repository": {
-        "url": "https://github.com/ds-hu/dsh-auto-task-center"
-      }
-    },
-    {
       "name": "@hllshiro/dsh-lanpost-bridge",
       "addedAt": "2026-11-26T09:48:41.370Z",
       "version": "0.1.3",
@@ -326,7 +306,25 @@
       "repository": {
         "url": "https://github.com/LeeRolling/dsh-boot-suite"
       }
+    },
+    {
+      "name": "superpowers-dsh",
+      "addedAt": "2026-11-30T02:14:59.875Z",
+      "version": "0.5.0",
+      "publishTimestamp": 1794114971,
+      "engines": {},
+      "integrity": "sha512-M/bSEu93jpmYnhM2I996rZ+8eH8uNFzm6c0PwimsnxiYtj3Yjr/iahgfaw2jud9CBGXOc4BBDkRJtt/HRu1eZw==",
+      "warmed": true,
+      "seen": [
+        "0.5.0"
+      ],
+      "lastCheckedAt": "2026-11-30T02:14:59.876Z",
+      "description": "Superpowers for the DeepSeek Harness: TDD, debugging, planning, and collaboration skills adapted from obra/superpowers",
+      "homepage": "https://github.com/LayneChai/superpowers-dsh",
+      "repository": {
+        "url": "https://github.com/LayneChai/superpowers-dsh"
+      }
     }
   ],
-  "updatedAt": "2026-11-27T01:27:00.358Z"
+  "updatedAt": "2026-11-30T02:14:59.876Z"
 }
