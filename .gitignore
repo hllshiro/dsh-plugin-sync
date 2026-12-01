@@ -1,11 +1,16 @@
+# 依赖
 node_modules/
+
+# 日志与系统文件
 *.log
 .DS_Store
 Thumbs.db
-# 一次性证据目录（如从旧工作区带过来）
+
+# 一次性证据/临时目录
 install-test*/
 resolve-test*/
 pack*/
 npm-cache/
-# 打包产物（zip / git bundle）
+
+# 打包产物（zip、git bundle）
 dist/
