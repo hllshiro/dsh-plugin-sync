@@ -7,3 +7,5 @@ install-test*/
 resolve-test*/
 pack*/
 npm-cache/
+# 打包产物（zip / git bundle）
+dist/
