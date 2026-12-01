@@ -425,6 +425,31 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "title": {
+        "en": "dsh-better-sidebar"
+      },
+      "description": {
+        "en": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers"
+      },
+      "repository": {
+        "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+      },
+      "versions": [
+        {
+          "version": "0.33.0",
+          "publishTimestamp": 1795508546,
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
     }
   ]
 }

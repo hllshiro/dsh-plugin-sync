@@ -345,7 +345,27 @@
       "repository": {
         "url": "https://github.com/good-saltfish/dsh-auto-rerun"
       }
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "addedAt": "2026-12-01T02:20:27.767Z",
+      "version": "0.33.0",
+      "publishTimestamp": 1795508546,
+      "engines": {
+        "dsh": ">=0.2.2-rc.3 <0.3.0",
+        "node": ">=20"
+      },
+      "integrity": "sha512-ZWiFCkFe9dgl9YvzQSACs+N0stvdyx5SmDFeVrVSs7xQnbtEX78Z/55tmBDvcluBzNPiM5SS4hfa7Q8DgQDxsQ==",
+      "warmed": true,
+      "seen": [
+        "0.33.0"
+      ],
+      "lastCheckedAt": "2026-12-01T02:20:27.768Z",
+      "description": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers",
+      "repository": {
+        "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+      }
     }
   ],
-  "updatedAt": "2026-11-30T02:41:09.561Z"
+  "updatedAt": "2026-12-01T02:20:28.815Z"
 }
