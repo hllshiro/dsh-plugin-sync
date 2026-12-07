@@ -51,8 +51,8 @@
       },
       "versions": [
         {
-          "version": "0.1.218",
-          "publishTimestamp": 1795960362,
+          "version": "0.1.219",
+          "publishTimestamp": 1796553305,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -66,7 +66,7 @@
         "en": "dsh-cost-meter"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(16 家,含 WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询"
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(18 家,含 Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Pl"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
       "repository": {
@@ -74,8 +74,8 @@
       },
       "versions": [
         {
-          "version": "1.9.100",
-          "publishTimestamp": 1796011587,
+          "version": "1.9.104",
+          "publishTimestamp": 1796382725,
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.3.0-0"
           },
@@ -92,7 +92,7 @@
         "en": "dsh-free-search"
       },
       "description": {
-        "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
+        "en": "Free web search for DeepSeek Harness: 44 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
       },
       "homepage": "https://github.com/DDDMUC/dsh-free-search",
       "repository": {
@@ -100,8 +100,8 @@
       },
       "versions": [
         {
-          "version": "0.9.94",
-          "publishTimestamp": 1796047843,
+          "version": "0.9.100",
+          "publishTimestamp": 1796498014,
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.4.0-0"
           },
@@ -127,8 +127,8 @@
       },
       "versions": [
         {
-          "version": "1.5.6",
-          "publishTimestamp": 1795944417,
+          "version": "1.5.8",
+          "publishTimestamp": 1796609283,
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           },
@@ -154,8 +154,8 @@
       },
       "versions": [
         {
-          "version": "1.5.1",
-          "publishTimestamp": 1795956101,
+          "version": "1.5.4",
+          "publishTimestamp": 1796609821,
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           },
@@ -180,8 +180,8 @@
       },
       "versions": [
         {
-          "version": "0.5.58",
-          "publishTimestamp": 1796063367,
+          "version": "0.5.62",
+          "publishTimestamp": 1796581934,
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
           },
@@ -206,8 +206,8 @@
       },
       "versions": [
         {
-          "version": "0.25.1",
-          "publishTimestamp": 1796048632,
+          "version": "0.26.0",
+          "publishTimestamp": 1796104085,
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           },
@@ -233,10 +233,10 @@
       },
       "versions": [
         {
-          "version": "0.90.0",
-          "publishTimestamp": 1796087439,
+          "version": "0.91.0",
+          "publishTimestamp": 1796498109,
           "engines": {
-            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
           },
           "source": {
             "type": "npm",
@@ -259,8 +259,8 @@
       },
       "versions": [
         {
-          "version": "1.85.1",
-          "publishTimestamp": 1795930907,
+          "version": "1.86.1",
+          "publishTimestamp": 1796408484,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -323,8 +323,8 @@
       },
       "versions": [
         {
-          "version": "0.22.6",
-          "publishTimestamp": 1796032265,
+          "version": "0.22.8",
+          "publishTimestamp": 1796492611,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -346,8 +346,8 @@
       },
       "versions": [
         {
-          "version": "0.2.124",
-          "publishTimestamp": 1795937012,
+          "version": "0.2.125",
+          "publishTimestamp": 1796301348,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -468,6 +468,33 @@
         {
           "version": "0.1.3",
           "publishTimestamp": 1790284792,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-global-todo",
+      "title": {
+        "en": "dsh-global-todo"
+      },
+      "description": {
+        "en": "Cross-session todo list for DeepSeek Harness where an agent\"s \"done\" never settles itself — the record waits in Needs review until a person confirms it. Built for a phone: the panel measures its own width, folds on scroll and keeps 44px touch targets. One"
+      },
+      "author": "LUgABeEEE",
+      "homepage": "https://lugabeeee.github.io/dsh-global-todo/",
+      "repository": {
+        "url": "https://github.com/LUgABeEEE/dsh-global-todo"
+      },
+      "versions": [
+        {
+          "version": "0.23.6",
+          "publishTimestamp": 1796199070,
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0"
+          },
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
