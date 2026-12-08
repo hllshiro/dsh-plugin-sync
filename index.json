@@ -577,6 +577,33 @@
           }
         }
       ]
+    },
+    {
+      "name": "@michengai/dsh-code-review",
+      "title": {
+        "en": "@michengai/dsh-code-review"
+      },
+      "description": {
+        "en": "DSH Code Review — 为 DeepSeek Harness 提供 Codex 风格代码审查、原生独立子 Agent、灵活范围选择和中英文报告 · Codex-style code review with native independent agents, flexible scope selection, and bilingual reports for DSH"
+      },
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-code-review",
+      "repository": {
+        "url": "https://github.com/MichengAI/dsh-code-review"
+      },
+      "versions": [
+        {
+          "version": "1.0.18",
+          "publishTimestamp": 1796605313,
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
     }
   ]
 }

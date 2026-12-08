@@ -500,7 +500,29 @@
       "repository": {
         "url": "https://github.com/ds-hu/dsh-auto-task-center"
       }
+    },
+    {
+      "name": "@michengai/dsh-code-review",
+      "addedAt": "2026-12-08T07:52:51.045Z",
+      "version": "1.0.18",
+      "publishTimestamp": 1796605313,
+      "engines": {
+        "dsh": ">=0.2.2-rc.1 <0.3.0-0",
+        "node": ">=22.19.0"
+      },
+      "integrity": "sha512-tgX5ykiMH6nr8PrTBpTLVuHmf94xqLIT4WZGGKzzSZeqnFCgtvL1LeFv6evjk7BUobxe1wFcyludI+KmIakpVg==",
+      "warmed": true,
+      "seen": [
+        "1.0.18"
+      ],
+      "lastCheckedAt": "2026-12-08T07:52:51.046Z",
+      "description": "DSH Code Review — 为 DeepSeek Harness 提供 Codex 风格代码审查、原生独立子 Agent、灵活范围选择和中英文报告 · Codex-style code review with native independent agents, flexible scope selection, and bilingual reports for DSH",
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-code-review",
+      "repository": {
+        "url": "https://github.com/MichengAI/dsh-code-review"
+      }
     }
   ],
-  "updatedAt": "2026-12-08T07:30:25.668Z"
+  "updatedAt": "2026-12-08T07:52:51.046Z"
 }
