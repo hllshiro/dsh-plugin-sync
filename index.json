@@ -501,6 +501,59 @@
           }
         }
       ]
+    },
+    {
+      "name": "@99galaxy/dsh-plugin-market",
+      "title": {
+        "en": "@99galaxy/dsh-plugin-market"
+      },
+      "description": {
+        "en": "DSH 插件市场：从左侧栏浏览 awesome-dsh-plugin 目录并一键安装。Browse the awesome-dsh-plugin catalog from the sidebar and install plugins."
+      },
+      "homepage": "https://github.com/99galaxy/dsh-plugin-market",
+      "repository": {
+        "url": "https://github.com/99galaxy/dsh-plugin-market"
+      },
+      "versions": [
+        {
+          "version": "1.2.2",
+          "publishTimestamp": 1793683860,
+          "engines": {
+            "dsh": ">=0.1.5-rc.1 <0.3.0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-todo-board",
+      "title": {
+        "en": "dsh-todo-board"
+      },
+      "description": {
+        "en": "跨会话 TODO 板（DSH 0.2.2 适配）：支持浮窗 / 一行停靠条 / 角落圆点隐藏 / DSH 原生右侧栏停靠四形态切换，原生跟随 DSH 浅深主题，快捷键 Alt+Shift+T 呼出；按会话归属与工作目录组织，支持快速输入、Ctrl+V 贴图、快捷定时、一键启动队列与全局暂停、搜索与状态筛选、点击跳转会话、SSE 实时同步、删除撤销、AI 自动续跑与新会话自动交接摘要；AI 写板严格受原生审批门与浏览器会话凭据保护。"
+      },
+      "author": "sueqet",
+      "homepage": "https://github.com/sueqet/dsh-todo-board",
+      "repository": {
+        "url": "https://github.com/sueqet/dsh-todo-board"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1795874922,
+          "engines": {
+            "dsh": ">=0.1.7-rc.2"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
     }
   ]
 }
