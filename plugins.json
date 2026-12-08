@@ -475,7 +475,27 @@
       "repository": {
         "url": "https://github.com/sueqet/dsh-todo-board"
       }
+    },
+    {
+      "name": "@ds-hu/dsh-auto-task-center",
+      "addedAt": "2026-12-08T07:29:07.169Z",
+      "version": "0.6.0",
+      "publishTimestamp": 1794850195,
+      "engines": {
+        "node": ">=20.19.0"
+      },
+      "integrity": "sha512-R4J9IURIYWIQ0Upz0mVK7CV0IPmqBWHCgacuwvehrWoyesMCR/+83+hoFOrtwS6HBhY8srz/aS/1uCUK866tJA==",
+      "warmed": true,
+      "seen": [
+        "0.6.0"
+      ],
+      "lastCheckedAt": "2026-12-08T07:29:07.170Z",
+      "description": "Task Center for the DeepSeek Harness Web GUI: create and manage Host-wide scheduled and webhook tasks from a sidebar page or the right sidebar, delivered into a new session in any workspace or into an existing session, plus a 任务管理 agent preset.",
+      "homepage": "https://github.com/ds-hu/dsh-auto-task-center",
+      "repository": {
+        "url": "https://github.com/ds-hu/dsh-auto-task-center"
+      }
     }
   ],
-  "updatedAt": "2026-12-08T07:21:14.696Z"
+  "updatedAt": "2026-12-08T07:29:07.170Z"
 }
