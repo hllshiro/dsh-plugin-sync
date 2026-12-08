@@ -15,7 +15,7 @@
       "seen": [
         "0.4.0"
       ],
-      "lastCheckedAt": "2026-12-07T05:44:47.216Z",
+      "lastCheckedAt": "2026-12-08T07:29:39.149Z",
       "description": "DeepSeek Harness Web GUI 的 n8n 工作流运维插件：设置页可管理多个 n8n 实例（每个实例一个别名 + 实例地址 + API Key，存储于 ~/.dsh/dsh-n8n-plugin.json），并提供 24 个 Agent 工具（n8n_instances、n8n_workflows、n8n_workflow_get/create/update/delete/publish/validate/clone/tags、n8n_executions、n8n_execution_g",
       "author": "lchqi1998",
       "homepage": "https://github.com/lchqi1998/dsh-n8n-plugin",
@@ -38,7 +38,7 @@
         "0.1.218",
         "0.1.219"
       ],
-      "lastCheckedAt": "2026-12-07T05:44:52.926Z",
+      "lastCheckedAt": "2026-12-08T07:29:51.073Z",
       "description": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all",
       "author": "ranxianglei",
       "homepage": "https://github.com/ranxianglei/billion-context",
@@ -49,22 +49,23 @@
     {
       "name": "dsh-cost-meter",
       "addedAt": "2026-11-26T09:40:10.011Z",
-      "version": "1.9.104",
-      "publishTimestamp": 1796382725,
+      "version": "1.9.106",
+      "publishTimestamp": 1796639823,
       "engines": {
         "dsh": ">=0.2.0-rc.1 <0.3.0-0",
         "node": ">=20"
       },
-      "integrity": "sha512-Fj6OFZfkYfpNllm2JyAf6aC+vnhXl1o+IYWFCp4M/Ch4mk3q1WyXLitFSIT8PvA4lCYD/Go0UDs++Ma5m1yE8Q==",
+      "integrity": "sha512-BKrqN15fChI638iAWMN+l29/utXYdLpnholl7x1us/WeVDDDizqEcxY2rLxNUyr6/BRFRqfs9qrf+koWQV5JcA==",
       "warmed": true,
       "seen": [
         "1.9.92",
         "1.9.93",
         "1.9.100",
-        "1.9.104"
+        "1.9.104",
+        "1.9.106"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:06.974Z",
-      "description": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(18 家,含 Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Pl",
+      "lastCheckedAt": "2026-12-08T07:29:52.533Z",
+      "description": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(19 家,含 OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark ",
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
       "repository": {
         "url": "https://github.com/Han-1413141/dsh-cost-meter"
@@ -73,20 +74,21 @@
     {
       "name": "dsh-free-search",
       "addedAt": "2026-11-26T09:40:10.575Z",
-      "version": "0.9.100",
-      "publishTimestamp": 1796498014,
+      "version": "1.0.0",
+      "publishTimestamp": 1796711614,
       "engines": {
         "dsh": ">=0.2.1-rc.2 <0.4.0-0",
-        "node": ">=20"
+        "node": ">=22"
       },
-      "integrity": "sha512-iQHhwkPhdBzhhTxZutoZbKXGG9mEdzNTFmlc1mGcdDYcw/QEOeOmIcgcuAP5OLgTlBBOG9DAlKFwnOWKGO3uoQ==",
+      "integrity": "sha512-XE9K1QRodcYNvLz5yfLeMYdec02MKQ4CGZa/rZOlV7qCVTwK0jUhlGHxa4gP0iyDPGsVdwNoi8CcZCX9Js4nsw==",
       "warmed": true,
       "seen": [
         "0.9.88",
         "0.9.94",
-        "0.9.100"
+        "0.9.100",
+        "1.0.0"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:07.701Z",
+      "lastCheckedAt": "2026-12-08T07:30:03.886Z",
       "description": "Free web search for DeepSeek Harness: 44 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/",
       "homepage": "https://github.com/DDDMUC/dsh-free-search",
       "repository": {
@@ -109,7 +111,7 @@
         "1.5.6",
         "1.5.8"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:08.015Z",
+      "lastCheckedAt": "2026-12-08T07:30:05.246Z",
       "description": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
       "author": "MichengAI",
       "homepage": "https://github.com/MichengAI/dsh-skills-manager",
@@ -120,20 +122,21 @@
     {
       "name": "@michengai/dsh-archive-manager",
       "addedAt": "2026-11-26T09:40:11.130Z",
-      "version": "1.5.4",
-      "publishTimestamp": 1796609821,
+      "version": "1.6.0",
+      "publishTimestamp": 1796650034,
       "engines": {
         "dsh": ">=0.2.2-rc.1 <0.3.0-0",
         "node": "^22.19.0 || >=24.0.0"
       },
-      "integrity": "sha512-PX3lb8EMByHsZ/s0A7e6syRRWe5mXx9xiSQqQ23s6JC+uUyf4QJb3jzfKpqUvF92919kNEZV3nV5w+qYGKRUUg==",
+      "integrity": "sha512-SBrYl1QTolunXYWuUZ8lqiO+SH7L4kUv6Av60W0SC3DcDDpM8X8hsLtMzRRZxr7BOfHp/VB3oal96TdmsEiDBA==",
       "warmed": true,
       "seen": [
         "1.5.0",
         "1.5.1",
-        "1.5.4"
+        "1.5.4",
+        "1.6.0"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:08.527Z",
+      "lastCheckedAt": "2026-12-08T07:30:06.006Z",
       "description": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.",
       "author": "MichengAI",
       "homepage": "https://github.com/MichengAI/dsh-archive-manager",
@@ -144,20 +147,21 @@
     {
       "name": "dsh-mnemon",
       "addedAt": "2026-11-26T09:40:11.407Z",
-      "version": "0.5.62",
-      "publishTimestamp": 1796581934,
+      "version": "0.5.63",
+      "publishTimestamp": 1796668363,
       "engines": {
         "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0",
         "node": ">=20"
       },
-      "integrity": "sha512-6NZiuVk98MlcsEPB8eM5FkG7W/Nx5N8oCVn+3S/X+nIuXBz/9ukcpCVMfNqEZcGjvdI1Fe8xnwmQa5LFZUBFRA==",
+      "integrity": "sha512-6fKVwD7XUZB7y4zR4keIggJQmw2V55q0Nh4eNTnTLUBGm1Cp6LNNWR7uk013GhGVSGimORAE6ABsHi3zo/A4Bg==",
       "warmed": true,
       "seen": [
         "0.5.55",
         "0.5.58",
-        "0.5.62"
+        "0.5.62",
+        "0.5.63"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:08.822Z",
+      "lastCheckedAt": "2026-12-08T07:30:07.837Z",
       "description": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon",
       "repository": {
@@ -179,7 +183,7 @@
         "0.25.1",
         "0.26.0"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:12.456Z",
+      "lastCheckedAt": "2026-12-08T07:30:17.628Z",
       "description": "In-window conversation rewind with workspace file restore",
       "homepage": "https://github.com/SiriLee/dsh-rewind",
       "repository": {
@@ -189,21 +193,22 @@
     {
       "name": "dsh-context",
       "addedAt": "2026-11-26T09:40:12.672Z",
-      "version": "0.91.0",
-      "publishTimestamp": 1796498109,
+      "version": "0.91.1",
+      "publishTimestamp": 1796692498,
       "engines": {
         "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4",
         "node": "^22.19.0 || >=24.0.0"
       },
-      "integrity": "sha512-LI9dRG3ua0ZM/29cWzTWWLgrUzUYmdkuCgsUkvoCj+KExagPlz0XO9+zS6FAtbRM/ff1u/W8BiDImtsD0Q4xwg==",
+      "integrity": "sha512-xuFkGQTwNH+gr25QOxdUP/0ErNC3ZV67gFH1M0WGYgV1QyQlqQUvk8WPuoM1Raqt6t1nOPrDbZyawWoATsKCmg==",
       "warmed": true,
       "seen": [
         "0.87.1",
         "0.87.2",
         "0.90.0",
-        "0.91.0"
+        "0.91.0",
+        "0.91.1"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:12.703Z",
+      "lastCheckedAt": "2026-12-08T07:30:18.222Z",
       "description": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
@@ -224,7 +229,7 @@
         "1.85.1",
         "1.86.1"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:13.058Z",
+      "lastCheckedAt": "2026-12-08T07:30:22.503Z",
       "description": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。",
       "homepage": "https://dshmarket.com",
       "repository": {
@@ -244,7 +249,7 @@
       "seen": [
         "1.0.0"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:14.127Z",
+      "lastCheckedAt": "2026-12-08T07:30:22.751Z",
       "description": "Starts DeepSeek Harness automatically with Windows, and adds a Settings > General switch plus a dsh_autostart tool to inspect, enable or disable the startup entry.",
       "author": "lolitakawayi",
       "homepage": "https://github.com/lolitakawayi/dsh-harness-autostart",
@@ -264,7 +269,7 @@
         "0.1.3",
         "0.1.4"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:14.395Z"
+      "lastCheckedAt": "2026-12-08T07:30:22.964Z"
     },
     {
       "name": "dsh-claude-style",
@@ -279,7 +284,7 @@
         "0.22.6",
         "0.22.8"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:14.535Z",
+      "lastCheckedAt": "2026-12-08T07:30:23.615Z",
       "description": "Claude Code Desktop theme for DeepSeek Harness (dsh) web GUI — visual & interaction overhaul",
       "author": "Nwflower",
       "homepage": "https://github.com/Nwflower/dsh-claude-style",
@@ -302,7 +307,7 @@
         "0.2.124",
         "0.2.125"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:14.895Z",
+      "lastCheckedAt": "2026-12-08T07:30:23.884Z",
       "description": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio.",
       "homepage": "https://github.com/duhu2000/dsh-mcp-connector",
       "repository": {
@@ -323,7 +328,7 @@
         "2.16.16",
         "2.16.18"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:16.723Z",
+      "lastCheckedAt": "2026-12-08T07:30:24.111Z",
       "description": "两幕启动动画（默认档案暖白 + 鲸鱼娘扫描睁眼，2K/4K 可切），支持导入视频/图片、三段转场、11→6 套配音音色与 5 种声音效果、聊天背景/循环视频、内置 iframe 启动模板（全景大肥鱼-含彩蛋版）与更新前自动回滚。",
       "author": "沈宏宏 · LeeRolling",
       "homepage": "https://github.com/LeeRolling/dsh-boot-suite",
@@ -342,7 +347,7 @@
       "seen": [
         "0.5.0"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:16.819Z",
+      "lastCheckedAt": "2026-12-08T07:30:24.340Z",
       "description": "Superpowers for the DeepSeek Harness: TDD, debugging, planning, and collaboration skills adapted from obra/superpowers",
       "homepage": "https://github.com/LayneChai/superpowers-dsh",
       "repository": {
@@ -362,7 +367,7 @@
       "seen": [
         "1.8.5"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:16.910Z",
+      "lastCheckedAt": "2026-12-08T07:30:24.593Z",
       "description": "模型断连自动重跑：同一会话内守住当前模型一直重试直到跑通（免费模型易堵塞；退避封顶），只有订阅过期/key 失效这类死路报错才停；另可选回合级 followup 续跑与选模型重试（默认关），并在右侧栏提供运行状态与开关面板。Keep a turn alive across provider hiccups: retries the same model in-session until it succeeds, stops only on dead routes (expired subscription",
       "author": "good-saltfish",
       "homepage": "https://github.com/good-saltfish/dsh-auto-rerun",
@@ -384,7 +389,7 @@
       "seen": [
         "0.33.0"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:17.032Z",
+      "lastCheckedAt": "2026-12-08T07:30:25.059Z",
       "description": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers",
       "repository": {
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
@@ -403,7 +408,7 @@
       "seen": [
         "0.1.3"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:17.312Z",
+      "lastCheckedAt": "2026-12-08T07:30:25.356Z",
       "description": "DSH host plugin: resumes turns interrupted by a host restart, requiring the agent to verify real-world state before continuing",
       "author": "Ruri",
       "homepage": "https://github.com/flandre2233/dsh-recovery-resume",
@@ -425,7 +430,7 @@
       "seen": [
         "0.23.6"
       ],
-      "lastCheckedAt": "2026-12-07T05:45:17.353Z",
+      "lastCheckedAt": "2026-12-08T07:30:25.637Z",
       "description": "Cross-session todo list for DeepSeek Harness where an agent\"s \"done\" never settles itself — the record waits in Needs review until a person confirms it. Built for a phone: the panel measures its own width, folds on scroll and keeps 44px touch targets. One",
       "author": "LUgABeEEE",
       "homepage": "https://lugabeeee.github.io/dsh-global-todo/",
@@ -447,7 +452,7 @@
       "seen": [
         "1.2.2"
       ],
-      "lastCheckedAt": "2026-12-08T07:21:09.513Z",
+      "lastCheckedAt": "2026-12-08T07:30:25.648Z",
       "description": "DSH 插件市场：从左侧栏浏览 awesome-dsh-plugin 目录并一键安装。Browse the awesome-dsh-plugin catalog from the sidebar and install plugins.",
       "homepage": "https://github.com/99galaxy/dsh-plugin-market",
       "repository": {
@@ -468,7 +473,7 @@
       "seen": [
         "1.0.0"
       ],
-      "lastCheckedAt": "2026-12-08T07:21:14.696Z",
+      "lastCheckedAt": "2026-12-08T07:30:25.658Z",
       "description": "跨会话 TODO 板（DSH 0.2.2 适配）：支持浮窗 / 一行停靠条 / 角落圆点隐藏 / DSH 原生右侧栏停靠四形态切换，原生跟随 DSH 浅深主题，快捷键 Alt+Shift+T 呼出；按会话归属与工作目录组织，支持快速输入、Ctrl+V 贴图、快捷定时、一键启动队列与全局暂停、搜索与状态筛选、点击跳转会话、SSE 实时同步、删除撤销、AI 自动续跑与新会话自动交接摘要；AI 写板严格受原生审批门与浏览器会话凭据保护。",
       "author": "sueqet",
       "homepage": "https://github.com/sueqet/dsh-todo-board",
@@ -489,7 +494,7 @@
       "seen": [
         "0.6.0"
       ],
-      "lastCheckedAt": "2026-12-08T07:29:07.170Z",
+      "lastCheckedAt": "2026-12-08T07:30:25.668Z",
       "description": "Task Center for the DeepSeek Harness Web GUI: create and manage Host-wide scheduled and webhook tasks from a sidebar page or the right sidebar, delivered into a new session in any workspace or into an existing session, plus a 任务管理 agent preset.",
       "homepage": "https://github.com/ds-hu/dsh-auto-task-center",
       "repository": {
@@ -497,5 +502,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T07:29:07.170Z"
+  "updatedAt": "2026-12-08T07:30:25.668Z"
 }
