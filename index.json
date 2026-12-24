@@ -66,7 +66,7 @@
         "en": "dsh-cost-meter"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(19 家,含 OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark "
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 1,000 多条渠道与模型价格记录，支持自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Cod"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
       "repository": {
@@ -74,10 +74,10 @@
       },
       "versions": [
         {
-          "version": "1.9.106",
-          "publishTimestamp": 1796639823,
+          "version": "1.9.123",
+          "publishTimestamp": 1798038099,
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            "dsh": "*"
           },
           "source": {
             "type": "npm",
@@ -92,7 +92,7 @@
         "en": "dsh-free-search"
       },
       "description": {
-        "en": "Free web search for DeepSeek Harness: 44 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
+        "en": "Free web search for DeepSeek Harness: 36 built-in engines (18 keyless + 18 keyed) plus 10 optional extension engines (brave, outcrawl, tinyfish, jina, baidu, kimi, aliyun, openai, gemini, claude), with auto routing, fallback, toolbox mode, web settings UI"
       },
       "homepage": "https://github.com/DDDMUC/dsh-free-search",
       "repository": {
@@ -100,10 +100,10 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1796711614,
+          "version": "1.4.8",
+          "publishTimestamp": 1798081195,
           "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
           },
           "source": {
             "type": "npm",
@@ -127,10 +127,10 @@
       },
       "versions": [
         {
-          "version": "1.5.8",
-          "publishTimestamp": 1796609283,
+          "version": "1.5.22",
+          "publishTimestamp": 1798026045,
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
           },
           "source": {
             "type": "npm",
@@ -154,10 +154,10 @@
       },
       "versions": [
         {
-          "version": "1.6.0",
-          "publishTimestamp": 1796650034,
+          "version": "1.10.4",
+          "publishTimestamp": 1798090467,
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.5.0-0"
           },
           "source": {
             "type": "npm",
@@ -180,10 +180,10 @@
       },
       "versions": [
         {
-          "version": "0.5.63",
-          "publishTimestamp": 1796668363,
+          "version": "1.0.3",
+          "publishTimestamp": 1798085216,
           "engines": {
-            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1"
           },
           "source": {
             "type": "npm",
@@ -233,10 +233,10 @@
       },
       "versions": [
         {
-          "version": "0.91.1",
-          "publishTimestamp": 1796692498,
+          "version": "0.99.1",
+          "publishTimestamp": 1798004741,
           "engines": {
-            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
           },
           "source": {
             "type": "npm",
@@ -259,8 +259,11 @@
       },
       "versions": [
         {
-          "version": "1.86.1",
-          "publishTimestamp": 1796408484,
+          "version": "1.88.10",
+          "publishTimestamp": 1798043612,
+          "engines": {
+            "dsh": ">=0.1.0-rc.7"
+          },
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -323,8 +326,8 @@
       },
       "versions": [
         {
-          "version": "0.22.8",
-          "publishTimestamp": 1796492611,
+          "version": "0.23.5",
+          "publishTimestamp": 1797783821,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -346,8 +349,8 @@
       },
       "versions": [
         {
-          "version": "0.2.125",
-          "publishTimestamp": 1796301348,
+          "version": "0.2.133",
+          "publishTimestamp": 1798031189,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -370,8 +373,8 @@
       },
       "versions": [
         {
-          "version": "2.16.18",
-          "publishTimestamp": 1796049811,
+          "version": "2.16.20",
+          "publishTimestamp": 1797783417,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -417,8 +420,8 @@
       },
       "versions": [
         {
-          "version": "1.8.5",
-          "publishTimestamp": 1793431026,
+          "version": "1.8.6",
+          "publishTimestamp": 1797854928,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -490,10 +493,10 @@
       },
       "versions": [
         {
-          "version": "0.23.6",
-          "publishTimestamp": 1796199070,
+          "version": "0.23.11",
+          "publishTimestamp": 1797750090,
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0"
+            "dsh": ">=0.2.0-rc.1 <0.4.0"
           },
           "source": {
             "type": "npm",
@@ -543,8 +546,8 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1795874922,
+          "version": "1.0.1",
+          "publishTimestamp": 1797761009,
           "engines": {
             "dsh": ">=0.1.7-rc.2"
           },
@@ -593,10 +596,215 @@
       },
       "versions": [
         {
-          "version": "1.0.18",
-          "publishTimestamp": 1796605313,
+          "version": "1.0.24",
+          "publishTimestamp": 1798091999,
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.5.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@hyzyn/dsh-codegraph",
+      "title": {
+        "en": "@hyzyn/dsh-codegraph"
+      },
+      "description": {
+        "en": "DSH Web GUI 的 Codegraph 集成插件：提供 Codegraph 状态、符号搜索、callers/callees/impact 查看与一键 sync/index，托管 codegraph MCP 服务器项目目录并向 agent 注入能力提示。"
+      },
+      "homepage": "https://github.com/hyzyn/dsh-plugin-kit/tree/main/packages/codegraph",
+      "repository": {
+        "url": "https://github.com/hyzyn/dsh-plugin-kit",
+        "directory": "packages/codegraph"
+      },
+      "versions": [
+        {
+          "version": "0.8.5",
+          "publishTimestamp": 1798076647,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@luoshuizhiwei/dsh-desktop-restart",
+      "title": {
+        "en": "@luoshuizhiwei/dsh-desktop-restart"
+      },
+      "description": {
+        "en": "给 DSH 桌面版加一键重启（Windows / macOS）：五个重启入口（重启面板、侧栏底部、会话标题栏、账号菜单、/restart-desktop）。只结束 Electron 主进程，宿主优雅退出、会话照常落盘；有任务在跑先问你，装插件时硬拦；重启完告诉你结果与耗时。另带定时重启/关闭、重启历史、登录体检、临时文件预览与隐藏反馈项。 One-click restart for DSH Desktop on Windows and macOS: five restart entry points (r"
+      },
+      "author": "luoshuizhiwei",
+      "homepage": "https://github.com/luoshuizhiwei/dsh-desktop-restart",
+      "repository": {
+        "url": "https://github.com/luoshuizhiwei/dsh-desktop-restart"
+      },
+      "versions": [
+        {
+          "version": "0.6.7",
+          "publishTimestamp": 1798085006,
+          "engines": {
+            "dsh": ">=0.2.0-rc.1"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@tt-a1i/archify-dsh",
+      "title": {
+        "en": "@tt-a1i/archify-dsh"
+      },
+      "description": {
+        "en": "Opt-in DeepSeek Harness Skill-only bundle for the Archify architecture-diagram skill."
+      },
+      "homepage": "https://github.com/tt-a1i/archify/tree/main/integrations/deepseek-harness",
+      "repository": {
+        "url": "https://github.com/tt-a1i/archify",
+        "directory": "integrations/deepseek-harness"
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1795400050,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-aupdate",
+      "title": {
+        "en": "dsh-aupdate"
+      },
+      "description": {
+        "en": "定时检查 DSH 插件更新，串行安装、就地生效，不重启；安装过程实时显示 pnpm 输出与用时并支持一键取消，可按版本忽略自动升级，可选收紧 pnpm 网络等待；「版本管理」页可浏览全部版本、逐版展开更新说明（缺失时回退到提交记录）并一键切换或回滚；装前自动按包备份、可一键恢复与卸载，整包快照可一键备份与恢复全部已装插件的版本、cordis.patch.yml 配置与 ~/.dsh 数据文件，带健康体检与可忽略的冲突提示；支持多种调度节奏、失败抑制、装前兼容性预检；动手前留快照、忙时自动让开，装失败自动恢"
+      },
+      "homepage": "https://github.com/CalmSun/dsh-aupdate",
+      "repository": {
+        "url": "https://github.com/CalmSun/dsh-aupdate"
+      },
+      "versions": [
+        {
+          "version": "1.0.8",
+          "publishTimestamp": 1797500053,
+          "engines": {
+            "dsh": ">=0.2.0-rc.1"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-bash-terminal-ts",
+      "title": {
+        "en": "dsh-bash-terminal-ts"
+      },
+      "description": {
+        "en": "DSH plugin: one shell tool that runs commands through PowerShell, Git Bash, MSYS2, WSL or Niubash on Windows, plus an embedded terminal for the bottom dock (dsh-better-sidebar's terminal tab) with per-shell activation switches and a default-shell fallback"
+      },
+      "author": "drscrewdriver",
+      "homepage": "https://github.com/drscrewdriver/dsh-bash-terminal-ts",
+      "repository": {
+        "url": "https://github.com/drscrewdriver/dsh-bash-terminal-ts"
+      },
+      "versions": [
+        {
+          "version": "0.11.37",
+          "publishTimestamp": 1797294864,
+          "engines": {
+            "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-config-manager",
+      "title": {
+        "en": "dsh-config-manager"
+      },
+      "description": {
+        "en": "Backup, restore, export, import, migrate and sync your DeepSeek Harness (DSH) configuration: settings, plugins, MCP servers, skills, agent presets and workspaces. One-click migration to another machine. DSH 配置一键备份、恢复、导出、导入、迁移与同步插件。"
+      },
+      "homepage": "https://github.com/xiajiajun516/dsh-config-manager",
+      "repository": {
+        "url": "https://github.com/xiajiajun516/dsh-config-manager"
+      },
+      "versions": [
+        {
+          "version": "0.17.0",
+          "publishTimestamp": 1797616317,
+          "engines": {
+            "dsh": ">=0.1.0-rc.6 <0.4.0-0"
+          },
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mermaid",
+      "title": {
+        "en": "dsh-mermaid"
+      },
+      "description": {
+        "en": "Render and edit Mermaid code blocks in DeepSeek Harness with diagram, code, and inline editor views."
+      },
+      "author": "Mrmo072",
+      "homepage": "https://github.com/MrmoLabs/dsh-mermaid",
+      "repository": {
+        "url": "https://github.com/MrmoLabs/dsh-mermaid"
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1797683890,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-prime-memory",
+      "title": {
+        "en": "dsh-prime-memory"
+      },
+      "description": {
+        "en": "L0~L3 分层蒸馏记忆插件 for DeepSeek Harness：自动捕获对话（L0）、抽取原子记忆（L1）、整合场景块（L2）、蒸馏核心画像/团队方法论（L3），并在模型步骤前自动召回注入。移植自 MemoryCore (TencentDB Agent Memory) 的管线设计。面板 UI 支持十语（zh/en/ru/pt/de/es/fr/it/ja/ko），需宿主语言包已注册对应语言。"
+      },
+      "author": "drscrewdriver",
+      "homepage": "https://github.com/drscrewdriver/dsh-prime-memory",
+      "repository": {
+        "url": "https://github.com/drscrewdriver/dsh-prime-memory"
+      },
+      "versions": [
+        {
+          "version": "0.36.8",
+          "publishTimestamp": 1798006787,
+          "engines": {
+            "dsh": ">=0.1.0-rc.2 <0.4.0-0"
           },
           "source": {
             "type": "npm",
