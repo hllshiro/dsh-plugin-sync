@@ -176,19 +176,20 @@
     {
       "name": "dsh-rewind-plugin",
       "addedAt": "2026-11-26T09:40:12.400Z",
-      "version": "0.26.0",
-      "publishTimestamp": 1796104085,
+      "version": "0.29.0",
+      "publishTimestamp": 1797671744,
       "engines": {
-        "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+        "dsh": ">=0.3.0-rc.1 <0.4.0-0"
       },
-      "integrity": "sha512-RMbwnA2xNgIRsZoEhR2N02VT6PRxIyxwGBs7yxLOMSK5IKk9WZhWTmPfcFZkVZwy+IlnIAe+/kargHur7RJmjQ==",
+      "integrity": "sha512-+BPNYRyYYG1La6EIpandD2d5wtsvVhctwTa8ZcV/4U6VZ0ANmiUmljCEEp/EoMDSaoFZFdG0sLK6Sy59SxGlpQ==",
       "warmed": true,
       "seen": [
         "0.24.1",
         "0.25.1",
-        "0.26.0"
+        "0.26.0",
+        "0.29.0"
       ],
-      "lastCheckedAt": "2026-12-24T06:14:36.064Z",
+      "lastCheckedAt": "2026-12-24T06:22:32.511Z",
       "description": "In-window conversation rewind with workspace file restore",
       "homepage": "https://github.com/SiriLee/dsh-rewind",
       "repository": {
@@ -391,19 +392,20 @@
     {
       "name": "dsh-better-sidebar",
       "addedAt": "2026-12-01T02:20:27.767Z",
-      "version": "0.33.0",
-      "publishTimestamp": 1795508546,
+      "version": "0.36.0",
+      "publishTimestamp": 1797934978,
       "engines": {
-        "dsh": ">=0.2.2-rc.3 <0.3.0",
+        "dsh": ">=0.3.0-rc.1 <0.4.0",
         "node": ">=20"
       },
-      "integrity": "sha512-ZWiFCkFe9dgl9YvzQSACs+N0stvdyx5SmDFeVrVSs7xQnbtEX78Z/55tmBDvcluBzNPiM5SS4hfa7Q8DgQDxsQ==",
+      "integrity": "sha512-/AQvbWJmKMkCLJuyw7N1m8hpq9SOz1tL/P1a0ExYrHFkllcwJZ8DhLMOLDfqFLx57/4EzUoiZnQoALV6F33enQ==",
       "warmed": true,
       "seen": [
-        "0.33.0"
+        "0.33.0",
+        "0.36.0"
       ],
-      "lastCheckedAt": "2026-12-24T06:14:36.421Z",
-      "description": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers",
+      "lastCheckedAt": "2026-12-24T06:24:13.533Z",
+      "description": "A genuinely better sidebar & bottom workbench for DeepSeek Harness — an out-of-the-box dev workbench, deeply customizable in Settings → Side card with one-click fallback to official tabs.",
       "repository": {
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       }
@@ -710,5 +712,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T06:16:06.005Z"
+  "updatedAt": "2026-12-24T06:24:37.834Z"
 }

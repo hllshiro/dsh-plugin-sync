@@ -206,10 +206,10 @@
       },
       "versions": [
         {
-          "version": "0.26.0",
-          "publishTimestamp": 1796104085,
+          "version": "0.29.0",
+          "publishTimestamp": 1797671744,
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
           },
           "source": {
             "type": "npm",
@@ -435,17 +435,17 @@
         "en": "dsh-better-sidebar"
       },
       "description": {
-        "en": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers"
+        "en": "A genuinely better sidebar & bottom workbench for DeepSeek Harness — an out-of-the-box dev workbench, deeply customizable in Settings → Side card with one-click fallback to official tabs."
       },
       "repository": {
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "versions": [
         {
-          "version": "0.33.0",
-          "publishTimestamp": 1795508546,
+          "version": "0.36.0",
+          "publishTimestamp": 1797934978,
           "engines": {
-            "dsh": ">=0.2.2-rc.3 <0.3.0"
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
           },
           "source": {
             "type": "npm",
