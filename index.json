@@ -66,7 +66,7 @@
         "en": "dsh-cost-meter"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 1,000 多条渠道与模型价格记录，支持自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 官网用量查询和本地 Credits 估算与火"
+        "en": "DeepSeek Harness 会话费用统计插件。查看会话与每日费用、预算、历史记录、服务商余额和 Coding Plan 额度。支持多厂商模型价格自动匹配、官方价格同步、峰谷计价提醒及 30 种界面语言。Track session and daily costs, budgets, history, balances and Coding Plan quotas. Includes model price matching, price sync, peak and off-peak alerts a"
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
       "repository": {
@@ -74,8 +74,8 @@
       },
       "versions": [
         {
-          "version": "1.9.136",
-          "publishTimestamp": 1798440395,
+          "version": "1.9.140",
+          "publishTimestamp": 1798469863,
           "engines": {
             "dsh": "*"
           },
@@ -94,14 +94,15 @@
       "description": {
         "en": "Free web search for DeepSeek Harness: 39 built-in engines (21 keyless + 18 keyed) plus 11 optional extension engines (webz, brave, outcrawl, tinyfish, jina, baidu, kimi, aliyun, openai, gemini, claude), with auto routing, fallback, toolbox mode, image sea"
       },
+      "author": "暮迟",
       "homepage": "https://github.com/DDDMUC/dsh-free-search",
       "repository": {
         "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
         {
-          "version": "1.6.9",
-          "publishTimestamp": 1798440474,
+          "version": "1.7.1",
+          "publishTimestamp": 1798516330,
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.5.0-0"
           },
@@ -180,8 +181,8 @@
       },
       "versions": [
         {
-          "version": "1.0.8",
-          "publishTimestamp": 1798379043,
+          "version": "1.0.9",
+          "publishTimestamp": 1798483220,
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1"
           },
@@ -647,8 +648,8 @@
       },
       "versions": [
         {
-          "version": "0.7.2",
-          "publishTimestamp": 1798389714,
+          "version": "0.7.3",
+          "publishTimestamp": 1798478556,
           "engines": {
             "dsh": ">=0.2.0-rc.1"
           },
@@ -801,8 +802,8 @@
       },
       "versions": [
         {
-          "version": "0.37.1",
-          "publishTimestamp": 1798392055,
+          "version": "0.37.2",
+          "publishTimestamp": 1798530190,
           "engines": {
             "dsh": ">=0.1.0-rc.2 <0.5.0-0"
           },

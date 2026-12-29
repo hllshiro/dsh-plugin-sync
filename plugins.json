@@ -49,13 +49,13 @@
     {
       "name": "dsh-cost-meter",
       "addedAt": "2026-11-26T09:40:10.011Z",
-      "version": "1.9.136",
-      "publishTimestamp": 1798440395,
+      "version": "1.9.140",
+      "publishTimestamp": 1798469863,
       "engines": {
         "dsh": "*",
         "node": ">=20"
       },
-      "integrity": "sha512-q2tfo96Qe9qip8B95IBsMuCAYey8viFLldHiAUMC0TlrOrN3v8/48YZuvUUJdb4J40YEVrBIJh8KxvMfLhaTSg==",
+      "integrity": "sha512-6XxDsn0vL+jEa+g+VWT6EB+bg9pF5xEF9roVKYbooTJP0hhgI/PSWqqAPHYItHbwRbrnbNQLS6L9DkTT8GyMSg==",
       "warmed": true,
       "seen": [
         "1.9.92",
@@ -65,10 +65,11 @@
         "1.9.106",
         "1.9.123",
         "1.9.126",
-        "1.9.136"
+        "1.9.136",
+        "1.9.140"
       ],
-      "lastCheckedAt": "2026-12-28T08:30:14.129Z",
-      "description": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 1,000 多条渠道与模型价格记录，支持自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 官网用量查询和本地 Credits 估算与火",
+      "lastCheckedAt": "2026-12-29T07:50:00.527Z",
+      "description": "DeepSeek Harness 会话费用统计插件。查看会话与每日费用、预算、历史记录、服务商余额和 Coding Plan 额度。支持多厂商模型价格自动匹配、官方价格同步、峰谷计价提醒及 30 种界面语言。Track session and daily costs, budgets, history, balances and Coding Plan quotas. Includes model price matching, price sync, peak and off-peak alerts a",
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
       "repository": {
         "url": "https://github.com/Han-1413141/dsh-cost-meter"
@@ -77,13 +78,13 @@
     {
       "name": "dsh-free-search",
       "addedAt": "2026-11-26T09:40:10.575Z",
-      "version": "1.6.9",
-      "publishTimestamp": 1798440474,
+      "version": "1.7.1",
+      "publishTimestamp": 1798516330,
       "engines": {
         "dsh": ">=0.2.1-rc.2 <0.5.0-0",
         "node": ">=22"
       },
-      "integrity": "sha512-f4JIfA/lxTmZvp5NmZ2bpXvcN8yoLzvdqyxWwrcooQYGZH7psQJHXdiRbfPJhfl4oJd1sMcnO6drc1xcEO2GAA==",
+      "integrity": "sha512-FXSs3h7bpbGKcLh5Yd6Phq+79M9bXXieSsdubgR5S/mNdEGADyWPJrLJ3iv9kHVGYriWJqYGhvgY5W5gj3zQmQ==",
       "warmed": true,
       "seen": [
         "0.9.88",
@@ -92,14 +93,16 @@
         "1.0.0",
         "1.4.8",
         "1.4.10",
-        "1.6.9"
+        "1.6.9",
+        "1.7.1"
       ],
-      "lastCheckedAt": "2026-12-28T08:30:37.508Z",
+      "lastCheckedAt": "2026-12-29T07:50:25.945Z",
       "description": "Free web search for DeepSeek Harness: 39 built-in engines (21 keyless + 18 keyed) plus 11 optional extension engines (webz, brave, outcrawl, tinyfish, jina, baidu, kimi, aliyun, openai, gemini, claude), with auto routing, fallback, toolbox mode, image sea",
       "homepage": "https://github.com/DDDMUC/dsh-free-search",
       "repository": {
         "url": "https://github.com/DDDMUC/dsh-free-search"
-      }
+      },
+      "author": "暮迟"
     },
     {
       "name": "@michengai/dsh-skills-manager",
@@ -159,13 +162,13 @@
     {
       "name": "dsh-mnemon",
       "addedAt": "2026-11-26T09:40:11.407Z",
-      "version": "1.0.8",
-      "publishTimestamp": 1798379043,
+      "version": "1.0.9",
+      "publishTimestamp": 1798483220,
       "engines": {
         "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1",
         "node": ">=20"
       },
-      "integrity": "sha512-eu9FXvzIG92oYuGjCFXJ9ll6QxNYxLgTcWkyPme5h8+ax+m+adjeR61FBUQ/xvQt+xKHCy6eHgoDgcoRVinrEw==",
+      "integrity": "sha512-Pd0Np2lCnAwuu7+d53O04y70gOc6hX4cpDAy7JAkzyktnfFKzIDgOoTcNwuG4O5koLa51aSD9catMlfzRKMU+g==",
       "warmed": true,
       "seen": [
         "0.5.55",
@@ -174,9 +177,10 @@
         "0.5.63",
         "1.0.3",
         "1.0.5",
-        "1.0.8"
+        "1.0.8",
+        "1.0.9"
       ],
-      "lastCheckedAt": "2026-12-28T08:30:40.078Z",
+      "lastCheckedAt": "2026-12-29T07:50:27.020Z",
       "description": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon",
       "repository": {
@@ -591,19 +595,20 @@
     {
       "name": "@luoshuizhiwei/dsh-desktop-restart",
       "addedAt": "2026-12-24T06:14:44.095Z",
-      "version": "0.7.2",
-      "publishTimestamp": 1798389714,
+      "version": "0.7.3",
+      "publishTimestamp": 1798478556,
       "engines": {
         "dsh": ">=0.2.0-rc.1",
         "node": ">=20"
       },
-      "integrity": "sha512-lo3kZXkAmJtReB970yyLA0sFFwI9wfrDKt0h7gKjK3Zga+7v8R1YbEFqQZua5a+W1HGEGwxtwf16HJmkUmctAA==",
+      "integrity": "sha512-5zYpVl1U1lkErU87fGnkwxtf9GX7cLA7sRg3O0pPNM4c733WHBrzxdTCDkTfcNVxzWUy1mTSPYgWSxUV9/LrWA==",
       "warmed": true,
       "seen": [
         "0.6.7",
-        "0.7.2"
+        "0.7.2",
+        "0.7.3"
       ],
-      "lastCheckedAt": "2026-12-28T08:32:06.440Z",
+      "lastCheckedAt": "2026-12-29T07:50:35.138Z",
       "description": "给 DSH 桌面版加一键重启（Windows / macOS）：五个重启入口（重启面板、侧栏底部、会话标题栏、账号菜单、/restart-desktop）。只结束 Electron 主进程，宿主优雅退出、会话照常落盘；有任务在跑先问你，装插件时硬拦；重启完告诉你结果与耗时。另带定时重启/关闭、重启历史、忽略隐藏子代理、登录体检、临时文件预览与隐藏界面按钮。 One-click restart for DSH Desktop on Windows and macOS: five restart entry ",
       "author": "luoshuizhiwei",
       "homepage": "https://github.com/luoshuizhiwei/dsh-desktop-restart",
@@ -723,20 +728,21 @@
     {
       "name": "dsh-prime-memory",
       "addedAt": "2026-12-24T06:15:38.083Z",
-      "version": "0.37.1",
-      "publishTimestamp": 1798392055,
+      "version": "0.37.2",
+      "publishTimestamp": 1798530190,
       "engines": {
         "dsh": ">=0.1.0-rc.2 <0.5.0-0",
         "node": ">=22.16.0"
       },
-      "integrity": "sha512-b2GzykQnrGjdaBjLEsKnWKNYdkwWE7c1/dD/20xVflObH10fzyhpdiISbDm3YbutCu5TzGgeO33UhuXYllHwHw==",
+      "integrity": "sha512-1JTXV7ZZlIEOasG2EZIbaG2opfkH6/uWPCAGT+8JRuW+xyq5fGYESEcXH1mdPqNlCAoExl0OZ/XKmf0RnBDBfQ==",
       "warmed": true,
       "seen": [
         "0.36.8",
         "0.37.0",
-        "0.37.1"
+        "0.37.1",
+        "0.37.2"
       ],
-      "lastCheckedAt": "2026-12-28T08:32:32.553Z",
+      "lastCheckedAt": "2026-12-29T07:50:36.137Z",
       "description": "L0~L3 分层蒸馏记忆插件 for DeepSeek Harness：自动捕获对话（L0）、抽取原子记忆（L1）、整合场景块（L2）、蒸馏核心画像/团队方法论（L3），并在模型步骤前自动召回注入。移植自 MemoryCore (TencentDB Agent Memory) 的管线设计。面板 UI 支持十语（zh/en/ru/pt/de/es/fr/it/ja/ko），需宿主语言包已注册对应语言。",
       "author": "drscrewdriver",
       "homepage": "https://github.com/drscrewdriver/dsh-prime-memory",
@@ -779,5 +785,5 @@
       "description": "Star-EADE、Star-SADE 与 Star-SCE 的架构建模、文档生成和想定编辑工具，支持配置本机软件路径。"
     }
   ],
-  "updatedAt": "2026-12-28T08:32:39.454Z"
+  "updatedAt": "2026-12-29T07:50:50.149Z"
 }
