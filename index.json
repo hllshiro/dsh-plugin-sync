@@ -855,6 +855,25 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-autostart-manager",
+      "title": {
+        "en": "dsh-autostart-manager"
+      },
+      "description": {
+        "en": "DSH 开机自启：Windows、macOS、Linux 登录后启动桌面客户端或本机 Web 服务。"
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1793989221,
+          "source": {
+            "type": "npm",
+            "registry": "http://npmjs.senjone.com/"
+          }
+        }
+      ]
     }
   ]
 }

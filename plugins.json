@@ -783,7 +783,23 @@
       ],
       "lastCheckedAt": "2026-12-25T08:02:25.012Z",
       "description": "Star-EADE、Star-SADE 与 Star-SCE 的架构建模、文档生成和想定编辑工具，支持配置本机软件路径。"
+    },
+    {
+      "name": "dsh-autostart-manager",
+      "addedAt": "2026-12-29T09:08:17.589Z",
+      "version": "0.3.0",
+      "publishTimestamp": 1793989221,
+      "engines": {
+        "node": ">=22"
+      },
+      "integrity": "sha512-G3iTdnS6S0I35VUZnGJ+AMAJqcNCZD3LFhbUGySM0zvZnxXwU6HQUBDOrSqa2kYpWRZzlK4e4Z7sji3n4n2KiA==",
+      "warmed": true,
+      "seen": [
+        "0.3.0"
+      ],
+      "lastCheckedAt": "2026-12-29T09:08:17.590Z",
+      "description": "DSH 开机自启：Windows、macOS、Linux 登录后启动桌面客户端或本机 Web 服务。"
     }
   ],
-  "updatedAt": "2026-12-29T07:50:50.149Z"
+  "updatedAt": "2026-12-29T09:08:17.591Z"
 }
