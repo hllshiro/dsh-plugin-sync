@@ -145,10 +145,13 @@
       "title": {
         "en": "@hllshiro/dsh-lanpost-bridge"
       },
+      "description": {
+        "en": "连接 lanpost-im 网关，让 DSH 会话与 lanpost 联系人、群聊互相收发消息，并支持发送图片、查询与撤回消息。"
+      },
       "versions": [
         {
-          "version": "0.1.4",
-          "publishTimestamp": 1795752432,
+          "version": "0.1.9",
+          "publishTimestamp": 1798619888,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -195,8 +198,8 @@
       },
       "versions": [
         {
-          "version": "2.16.21",
-          "publishTimestamp": 1798217929,
+          "version": "2.16.22",
+          "publishTimestamp": 1798604442,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
