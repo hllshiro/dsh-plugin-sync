@@ -10,33 +10,6 @@
   },
   "plugins": [
     {
-      "name": "dsh-n8n-plugin",
-      "title": {
-        "en": "dsh-n8n-plugin"
-      },
-      "description": {
-        "en": "DeepSeek Harness Web GUI 的 n8n 工作流运维插件：设置页可管理多个 n8n 实例（每个实例一个别名 + 实例地址 + API Key，存储于 ~/.dsh/dsh-n8n-plugin.json），并提供 24 个 Agent 工具（n8n_instances、n8n_workflows、n8n_workflow_get/create/update/delete/publish/validate/clone/tags、n8n_executions、n8n_execution_g"
-      },
-      "author": "lchqi1998",
-      "homepage": "https://github.com/lchqi1998/dsh-n8n-plugin",
-      "repository": {
-        "url": "https://github.com/lchqi1998/dsh-n8n-plugin"
-      },
-      "versions": [
-        {
-          "version": "0.4.0",
-          "publishTimestamp": 1794464680,
-          "engines": {
-            "dsh": ">=0.2.1-rc.2"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
       "name": "billion-context",
       "title": {
         "en": "billion-context"
@@ -61,59 +34,6 @@
       ]
     },
     {
-      "name": "dsh-cost-meter",
-      "title": {
-        "en": "dsh-cost-meter"
-      },
-      "description": {
-        "en": "DeepSeek Harness 会话费用统计插件。查看会话与每日费用、预算、历史记录、服务商余额和 Coding Plan 额度。支持多厂商模型价格自动匹配、官方价格同步、峰谷计价提醒及 30 种界面语言。Track session and daily costs, budgets, history, balances and Coding Plan quotas. Includes model price matching, price sync, peak and off-peak alerts a"
-      },
-      "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
-      "repository": {
-        "url": "https://github.com/Han-1413141/dsh-cost-meter"
-      },
-      "versions": [
-        {
-          "version": "1.9.140",
-          "publishTimestamp": 1798469863,
-          "engines": {
-            "dsh": "*"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-free-search",
-      "title": {
-        "en": "dsh-free-search"
-      },
-      "description": {
-        "en": "Free web search for DeepSeek Harness: 39 built-in engines (21 keyless + 18 keyed) plus 11 optional extension engines (webz, brave, outcrawl, tinyfish, jina, baidu, kimi, aliyun, openai, gemini, claude), with auto routing, fallback, toolbox mode, image sea"
-      },
-      "author": "暮迟",
-      "homepage": "https://github.com/DDDMUC/dsh-free-search",
-      "repository": {
-        "url": "https://github.com/DDDMUC/dsh-free-search"
-      },
-      "versions": [
-        {
-          "version": "1.7.1",
-          "publishTimestamp": 1798516330,
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
       "name": "@michengai/dsh-skills-manager",
       "title": {
         "en": "@michengai/dsh-skills-manager"
@@ -128,8 +48,8 @@
       },
       "versions": [
         {
-          "version": "1.5.29",
-          "publishTimestamp": 1798361837,
+          "version": "1.5.30",
+          "publishTimestamp": 1798555619,
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.5.0-0"
           },
@@ -155,8 +75,8 @@
       },
       "versions": [
         {
-          "version": "1.12.2",
-          "publishTimestamp": 1798358118,
+          "version": "1.12.3",
+          "publishTimestamp": 1798552368,
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.5.0-0"
           },
@@ -181,36 +101,10 @@
       },
       "versions": [
         {
-          "version": "1.0.9",
-          "publishTimestamp": 1798483220,
+          "version": "1.0.10",
+          "publishTimestamp": 1798551678,
           "engines": {
-            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-rewind-plugin",
-      "title": {
-        "en": "dsh-rewind-plugin"
-      },
-      "description": {
-        "en": "In-window conversation rewind with workspace file restore"
-      },
-      "homepage": "https://github.com/SiriLee/dsh-rewind",
-      "repository": {
-        "url": "https://github.com/SiriLee/dsh-rewind"
-      },
-      "versions": [
-        {
-          "version": "0.30.1",
-          "publishTimestamp": 1798436829,
-          "engines": {
-            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1 || 0.4.0-rc.2"
           },
           "source": {
             "type": "npm",
@@ -234,61 +128,11 @@
       },
       "versions": [
         {
-          "version": "0.101.2",
-          "publishTimestamp": 1798444158,
+          "version": "0.101.3",
+          "publishTimestamp": 1798530987,
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.1"
           },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dshmarket",
-      "title": {
-        "en": "dshmarket"
-      },
-      "description": {
-        "en": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。"
-      },
-      "homepage": "https://dshmarket.com",
-      "repository": {
-        "url": "https://github.com/dsh-market/dsh-market"
-      },
-      "versions": [
-        {
-          "version": "1.89.1",
-          "publishTimestamp": 1798304943,
-          "engines": {
-            "dsh": ">=0.1.0-rc.7"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-harness-autostart",
-      "title": {
-        "en": "dsh-harness-autostart"
-      },
-      "description": {
-        "en": "Starts DeepSeek Harness automatically with Windows, and adds a Settings > General switch plus a dsh_autostart tool to inspect, enable or disable the startup entry."
-      },
-      "author": "lolitakawayi",
-      "homepage": "https://github.com/lolitakawayi/dsh-harness-autostart",
-      "repository": {
-        "url": "https://github.com/lolitakawayi/dsh-harness-autostart"
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1793422419,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -327,31 +171,8 @@
       },
       "versions": [
         {
-          "version": "0.24.0",
-          "publishTimestamp": 1798295744,
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-mcp-connector",
-      "title": {
-        "en": "dsh-mcp-connector"
-      },
-      "description": {
-        "en": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio."
-      },
-      "homepage": "https://github.com/duhu2000/dsh-mcp-connector",
-      "repository": {
-        "url": "https://github.com/duhu2000/dsh-mcp-connector"
-      },
-      "versions": [
-        {
-          "version": "0.2.136",
-          "publishTimestamp": 1798305721,
+          "version": "0.25.0",
+          "publishTimestamp": 1798567734,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -407,30 +228,6 @@
       ]
     },
     {
-      "name": "dsh-auto-rerun",
-      "title": {
-        "en": "dsh-auto-rerun"
-      },
-      "description": {
-        "en": "模型断连自动重跑：同一会话内守住当前模型一直重试直到跑通（免费模型易堵塞；退避封顶），只有订阅过期/key 失效这类死路报错才停；另可选回合级 followup 续跑与选模型重试（默认关），并在右侧栏提供运行状态与开关面板。Keep a turn alive across provider hiccups: retries the same model in-session until it succeeds, stops only on dead routes (expired subscription"
-      },
-      "author": "good-saltfish",
-      "homepage": "https://github.com/good-saltfish/dsh-auto-rerun",
-      "repository": {
-        "url": "https://github.com/good-saltfish/dsh-auto-rerun"
-      },
-      "versions": [
-        {
-          "version": "1.8.6",
-          "publishTimestamp": 1797854928,
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-better-sidebar",
       "title": {
         "en": "dsh-better-sidebar"
@@ -447,110 +244,6 @@
           "publishTimestamp": 1798395143,
           "engines": {
             "dsh": ">=0.4.0-rc.1 <0.5.0"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-recovery-resume",
-      "title": {
-        "en": "dsh-recovery-resume"
-      },
-      "description": {
-        "en": "DSH host plugin: resumes turns interrupted by a host restart, requiring the agent to verify real-world state before continuing"
-      },
-      "author": "Ruri",
-      "homepage": "https://github.com/flandre2233/dsh-recovery-resume",
-      "repository": {
-        "url": "https://github.com/flandre2233/dsh-recovery-resume"
-      },
-      "versions": [
-        {
-          "version": "0.1.3",
-          "publishTimestamp": 1790284792,
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-global-todo",
-      "title": {
-        "en": "dsh-global-todo"
-      },
-      "description": {
-        "en": "Cross-session todo list for DeepSeek Harness where an agent\"s \"done\" never settles itself — the record waits in Needs review until a person confirms it. Built for a phone: the panel measures its own width, folds on scroll and keeps 44px touch targets. One"
-      },
-      "author": "LUgABeEEE",
-      "homepage": "https://lugabeeee.github.io/dsh-global-todo/",
-      "repository": {
-        "url": "https://github.com/LUgABeEEE/dsh-global-todo"
-      },
-      "versions": [
-        {
-          "version": "0.23.12",
-          "publishTimestamp": 1798379485,
-          "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.5.0-0"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@99galaxy/dsh-plugin-market",
-      "title": {
-        "en": "@99galaxy/dsh-plugin-market"
-      },
-      "description": {
-        "en": "DSH 插件市场：从左侧栏浏览 awesome-dsh-plugin 目录并一键安装。Browse the awesome-dsh-plugin catalog from the sidebar and install plugins."
-      },
-      "homepage": "https://github.com/99galaxy/dsh-plugin-market",
-      "repository": {
-        "url": "https://github.com/99galaxy/dsh-plugin-market"
-      },
-      "versions": [
-        {
-          "version": "1.2.2",
-          "publishTimestamp": 1793683860,
-          "engines": {
-            "dsh": ">=0.1.5-rc.1 <0.3.0"
-          },
-          "source": {
-            "type": "npm",
-            "registry": "http://npmjs.senjone.com/"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-todo-board",
-      "title": {
-        "en": "dsh-todo-board"
-      },
-      "description": {
-        "en": "跨会话 TODO 板（DSH 0.2.2 适配）：支持浮窗 / 一行停靠条 / 角落圆点隐藏 / DSH 原生右侧栏停靠四形态切换，原生跟随 DSH 浅深主题，快捷键 Alt+Shift+T 呼出；按会话归属与工作目录组织，支持快速输入、Ctrl+V 贴图、快捷定时、一键启动队列与全局暂停、搜索与状态筛选、点击跳转会话、SSE 实时同步、删除撤销、AI 自动续跑与新会话自动交接摘要；AI 写板严格受原生审批门与浏览器会话凭据保护。"
-      },
-      "author": "sueqet",
-      "homepage": "https://github.com/sueqet/dsh-todo-board",
-      "repository": {
-        "url": "https://github.com/sueqet/dsh-todo-board"
-      },
-      "versions": [
-        {
-          "version": "1.0.3",
-          "publishTimestamp": 1798385136,
-          "engines": {
-            "dsh": ">=0.1.7-rc.2"
           },
           "source": {
             "type": "npm",
@@ -597,8 +290,8 @@
       },
       "versions": [
         {
-          "version": "1.0.26",
-          "publishTimestamp": 1798352612,
+          "version": "1.0.27",
+          "publishTimestamp": 1798548917,
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.5.0-0"
           },
@@ -624,8 +317,8 @@
       },
       "versions": [
         {
-          "version": "0.8.6",
-          "publishTimestamp": 1798378712,
+          "version": "0.8.8",
+          "publishTimestamp": 1798554450,
           "source": {
             "type": "npm",
             "registry": "http://npmjs.senjone.com/"
@@ -751,8 +444,8 @@
       },
       "versions": [
         {
-          "version": "0.19.3",
-          "publishTimestamp": 1798387022,
+          "version": "0.20.0",
+          "publishTimestamp": 1798556430,
           "engines": {
             "dsh": ">=0.1.0-rc.6 <0.5.0-0"
           },
@@ -802,8 +495,8 @@
       },
       "versions": [
         {
-          "version": "0.37.2",
-          "publishTimestamp": 1798530190,
+          "version": "0.38.0",
+          "publishTimestamp": 1798531380,
           "engines": {
             "dsh": ">=0.1.0-rc.2 <0.5.0-0"
           },
